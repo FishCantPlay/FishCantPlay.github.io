@@ -18,13 +18,8 @@
             --text-muted: #B6C0BD;
         }
 
-        * {
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
 
         body {
             margin: 0;
@@ -35,9 +30,7 @@
             overflow-x: hidden;
         }
 
-        button {
-            font: inherit;
-        }
+        button { font: inherit; }
 
         .background-shape {
             position: fixed;
@@ -91,10 +84,7 @@
             padding: 65px 7% 110px;
         }
 
-        .page-inner {
-            max-width: 1250px;
-            margin: 0 auto;
-        }
+        .page-inner { max-width: 1250px; margin: 0 auto; }
 
         .art-header {
             position: relative;
@@ -177,10 +167,7 @@
             box-shadow: 0 0 18px rgba(232, 143, 166, 0.2);
         }
 
-        .art-section {
-            margin-bottom: 85px;
-            scroll-margin-top: 35px;
-        }
+        .art-section { margin-bottom: 85px; scroll-margin-top: 35px; }
 
         .section-heading {
             display: flex;
@@ -200,11 +187,7 @@
         .section-heading span {
             flex: 1;
             height: 1px;
-            background: linear-gradient(
-                90deg,
-                rgba(232, 143, 166, 0.65),
-                transparent
-            );
+            background: linear-gradient(90deg, rgba(232, 143, 166, 0.65), transparent);
         }
 
         .art-grid {
@@ -225,12 +208,10 @@
             border: 1px solid rgba(3, 108, 95, 0.65);
             border-radius: 7px;
             cursor: pointer;
-            transition: transform 0.25s ease, border-color 0.25s ease,
-                        box-shadow 0.25s ease;
+            transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
         }
 
-        .art-card:hover,
-        .art-card:focus-visible {
+        .art-card:hover, .art-card:focus-visible {
             transform: translateY(-6px);
             border-color: var(--pink);
             box-shadow: 0 8px 28px rgba(3, 108, 95, 0.22);
@@ -262,18 +243,11 @@
             transition: transform 0.4s ease;
         }
 
-        .art-card:hover .card-image img {
-            transform: scale(1.04);
-        }
+        .art-card:hover .card-image img { transform: scale(1.04); }
 
-        .card-image-placeholder {
-            padding: 20px;
-            line-height: 1.6;
-        }
+        .card-image-placeholder { padding: 20px; line-height: 1.6; }
 
-        .card-info {
-            padding: 20px 21px 23px;
-        }
+        .card-info { padding: 20px 21px 23px; }
 
         .card-info h3 {
             margin: 0 0 9px;
@@ -298,7 +272,6 @@
         }
 
         /* SLIDESHOW POPUP */
-
         .art-modal {
             display: none;
             position: fixed;
@@ -311,22 +284,13 @@
             backdrop-filter: blur(8px);
         }
 
-        .art-modal.active {
-            display: flex;
-        }
+        .art-modal.active { display: flex; }
 
-        /* The pop-out uses the same framed, layered look as the About slideshow. */
         .modal-content {
             position: relative;
             display: grid;
             grid-template-columns: minmax(0, 1fr);
-            grid-template-areas:
-                "top"
-                "title"
-                "art"
-                "info"
-                "controls"
-                "hint";
+            grid-template-areas: "top" "title" "art" "info" "controls" "hint";
             column-gap: 0;
             row-gap: 10px;
             width: min(1050px, 100%);
@@ -339,10 +303,8 @@
                 #080D0D;
             border: 2px solid var(--teal);
             border-radius: 3px;
-            box-shadow:
-                12px 12px 0 var(--pink-dark),
-                18px 18px 0 var(--teal-dark),
-                0 0 35px rgba(232,143,166,.16);
+            box-shadow: 12px 12px 0 var(--pink-dark), 18px 18px 0 var(--teal-dark),
+                        0 0 35px rgba(232,143,166,.16);
             animation: artModalIn .45s ease;
         }
 
@@ -373,9 +335,7 @@
             cursor: pointer;
         }
 
-        .modal-close:hover {
-            color: white;
-        }
+        .modal-close:hover { color: white; }
 
         .modal-topline {
             display: flex;
@@ -427,10 +387,8 @@
                 radial-gradient(circle at 30% 70%,rgba(3,108,95,.28),transparent 40%),
                 #0A1514;
             border: 2px solid var(--teal);
-            box-shadow:
-                10px 10px 0 var(--pink-dark),
-                15px 15px 0 var(--teal-dark),
-                0 0 26px rgba(232,143,166,.12);
+            box-shadow: 10px 10px 0 var(--pink-dark), 15px 15px 0 var(--teal-dark),
+                        0 0 26px rgba(232,143,166,.12);
         }
 
         .modal-art img {
@@ -468,7 +426,6 @@
             letter-spacing: .5px;
         }
 
-        /* Smaller, easier-to-read supporting text beneath the artwork. */
         .modal-description {
             max-width: 850px;
             margin: 0 auto;
@@ -507,10 +464,7 @@
             transform: scale(1.08);
         }
 
-        .slide-button:disabled {
-            opacity: 0.3;
-            cursor: not-allowed;
-        }
+        .slide-button:disabled { opacity: 0.3; cursor: not-allowed; }
 
         .slide-dots {
             display: flex;
@@ -544,13 +498,12 @@
         }
 
         /* FOUR-YEAR PROGRESS COMPARISON SLIDES */
-        /* Give comparison slides their own larger layout so the image and
-           slider are not trapped inside the normal slideshow image height. */
         .modal-content.comparison-modal {
             width: min(1800px, 98vw);
             max-height: 98vh;
             padding: 24px clamp(12px, 2vw, 30px);
         }
+
         .modal-content.comparison-modal .modal-art {
             display: block;
             width: 100%;
@@ -563,6 +516,7 @@
             box-shadow: none;
             background: transparent;
         }
+
         .comparison-wrap {
             width: 100%;
             max-width: 1700px;
@@ -570,6 +524,7 @@
             padding: 4px 2px 10px;
             text-align: center;
         }
+
         .comparison-stage {
             position: relative;
             width: 100%;
@@ -581,11 +536,9 @@
             box-shadow: 8px 8px 0 var(--pink-dark), 12px 12px 0 var(--teal-dark);
             isolation: isolate;
         }
-        .comparison-half {
-            position: absolute;
-            inset: 0;
-            overflow: hidden;
-        }
+
+        .comparison-half { position: absolute; inset: 0; overflow: hidden; }
+
         .comparison-half img {
             display: block;
             width: 100%;
@@ -597,6 +550,7 @@
             cursor: default;
             background: #0A1514;
         }
+
         .comparison-placeholder {
             display: flex;
             align-items: center;
@@ -610,6 +564,7 @@
             line-height: 1.6;
             background: radial-gradient(circle at 50% 45%, rgba(3,108,95,.22), transparent 60%), #0A1514;
         }
+
         .comparison-divider {
             position: absolute;
             z-index: 4;
@@ -625,6 +580,7 @@
             cursor: ew-resize;
             touch-action: none;
         }
+
         .comparison-divider::after {
             content: "↔";
             position: absolute;
@@ -644,6 +600,7 @@
             pointer-events: none;
             box-shadow: 0 2px 12px rgba(0,0,0,.45);
         }
+
         .comparison-label {
             position: absolute;
             z-index: 5;
@@ -657,8 +614,10 @@
             letter-spacing: 1px;
             pointer-events: none;
         }
+
         .comparison-label.old { left: 12px; }
         .comparison-label.new { right: 12px; }
+
         .comparison-instruction {
             margin: 12px 0 0;
             color: var(--text-muted);
@@ -666,80 +625,30 @@
             line-height: 1.5;
         }
 
-
         @media (max-width: 850px) {
-            .modal-content.comparison-modal {
-                width: 96vw;
-                padding: 22px 14px;
-            }
-            .comparison-stage {
-                height: clamp(440px, 76vh, 820px);
-                min-height: 440px;
-            }
-            .comparison-divider::after {
-                width: 48px;
-                height: 48px;
-                font-size: 24px;
-            }
-            .art-grid {
-                grid-template-columns: repeat(2, minmax(0, 1fr));
-            }
-
-            .modal-content {
-                column-gap: 0;
-                padding: 30px 25px;
-            }
-
-            .modal-art {
-                min-height: 260px;
-                max-height: 48vh;
-            }
-
-            .modal-art img {
-                max-height: 48vh;
-            }
-
-            .modal-description {
-                font-size: 13px;
-                text-align: center;
-            }
+            .modal-content.comparison-modal { width: 96vw; padding: 22px 14px; }
+            .comparison-stage { height: clamp(440px, 76vh, 820px); min-height: 440px; }
+            .comparison-divider::after { width: 48px; height: 48px; font-size: 24px; }
+            .art-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .modal-content { column-gap: 0; padding: 30px 25px; }
+            .modal-art { min-height: 260px; max-height: 48vh; }
+            .modal-art img { max-height: 48vh; }
+            .modal-description { font-size: 13px; text-align: center; }
         }
 
         @media (max-width: 600px) {
-            .page {
-                padding: 35px 18px 75px;
-            }
-
-            .art-header {
-                padding: 35px 10px 50px;
-            }
-
-            .art-header p {
-                font-size: 16px;
-            }
-
-            .art-grid {
-                grid-template-columns: 1fr;
-            }
-
+            .page { padding: 35px 18px 75px; }
+            .art-header { padding: 35px 10px 50px; }
+            .art-header p { font-size: 16px; }
+            .art-grid { grid-template-columns: 1fr; }
             .art-navigation {
                 flex-direction: column;
                 align-items: stretch;
                 margin-bottom: 55px;
             }
-
-            .art-navigation a {
-                text-align: center;
-            }
-
-            .section-heading h2 {
-                font-size: 28px;
-            }
-
-            .art-modal {
-                padding: 10px;
-            }
-
+            .art-navigation a { text-align: center; }
+            .section-heading h2 { font-size: 28px; }
+            .art-modal { padding: 10px; }
             .modal-content {
                 display: flex;
                 flex-direction: column;
@@ -748,43 +657,22 @@
                 padding: 25px 20px 20px;
                 box-shadow: 7px 7px 0 var(--pink-dark), 11px 11px 0 var(--teal-dark);
             }
-
             .modal-title {
                 padding-right: 20px;
                 margin-top: 4px;
                 font-size: clamp(34px, 9vw, 46px);
                 text-align: center;
             }
-
             .modal-art {
                 min-height: 220px;
                 max-height: 42vh;
                 box-shadow: 6px 6px 0 var(--pink-dark), 9px 9px 0 var(--teal-dark);
             }
-
-            .modal-art img {
-                max-height: 42vh;
-            }
-
-            .modal-description {
-                font-size: 13px;
-                line-height: 1.65;
-                text-align: center;
-            }
-
-            .modal-controls {
-                flex-wrap: wrap;
-            }
-
-            .slide-button {
-                min-width: 95px;
-                flex: 1;
-            }
-
-            .slide-dots {
-                order: 3;
-                width: 100%;
-            }
+            .modal-art img { max-height: 42vh; }
+            .modal-description { font-size: 13px; line-height: 1.65; text-align: center; }
+            .modal-controls { flex-wrap: wrap; }
+            .slide-button { min-width: 95px; flex: 1; }
+            .slide-dots { order: 3; width: 100%; }
         }
     </style>
 
@@ -983,12 +871,7 @@ img { cursor: zoom-in; }
     <div class="art-modal" id="artModal" aria-hidden="true">
         <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
 
-            <button
-                class="modal-close"
-                id="modalClose"
-                type="button"
-                aria-label="Close slideshow"
-            >×</button>
+            <button class="modal-close" id="modalClose" type="button" aria-label="Close slideshow">×</button>
 
             <div class="modal-topline">
                 <span class="modal-number" id="modalNumber">01 / 05</span>
@@ -998,9 +881,7 @@ img { cursor: zoom-in; }
             <h2 class="modal-title" id="modalTitle">Artwork title</h2>
 
             <div class="modal-art" id="modalArt">
-                <div class="modal-art-placeholder">
-                    Your artwork will appear here.
-                </div>
+                <div class="modal-art-placeholder">Your artwork will appear here.</div>
             </div>
 
             <div class="modal-info">
@@ -1009,15 +890,9 @@ img { cursor: zoom-in; }
             </div>
 
             <div class="modal-controls">
-                <button class="slide-button" id="previousSlide" type="button">
-                    ← PREVIOUS
-                </button>
-
+                <button class="slide-button" id="previousSlide" type="button">← PREVIOUS</button>
                 <div class="slide-dots" id="slideDots"></div>
-
-                <button class="slide-button" id="nextSlide" type="button">
-                    NEXT →
-                </button>
+                <button class="slide-button" id="nextSlide" type="button">NEXT →</button>
             </div>
 
             <p class="modal-hint">
@@ -1071,6 +946,22 @@ I also recreated the poses used for the earlier model. Keeping the poses consist
 The texturing stage was important for bringing the stylised design together. I wanted the surface details to support the character's forms and materials without making the model feel overly realistic or visually noisy. The smaller sculpted details helped add interest where it was needed, while the broader colour and material choices kept the overall look readable.
 
 Working between Maya, Substance Painter and ZBrush also gave me more experience moving a character through a multi-application workflow. It required me to consider how the model, its surface information and its smaller sculpted features would work together in the final presentation. This is an area I would like to continue developing, particularly in making material choices more deliberate and ensuring that fine details remain visible at the scale and distance the character is intended to be viewed.`
+                    },
+                    {
+                        title: "Final Model, Normal Map and Wireframe",
+                        subtitle: "Projecting high-poly sculpted detail onto an optimised low-poly model",
+                        image: "images/art/frog-final-normal-wireframe.png",
+                        description: `This slide brings together the finished frog model, its baked normal map and the low-poly wireframe to show how the different parts of the character workflow fit together.
+
+After creating the main character model in Maya, I used ZBrush to develop finer surface details on a higher-resolution version of the model. Keeping all of that sculpted detail in the final mesh would make the character unnecessarily dense for many real-time uses. Instead, I explored high-to-low poly normal map baking, which transfers the appearance of the high-resolution surface onto the lower-resolution model.
+
+The process is often described as projection because the baking software projects information from the high-poly mesh onto the surface of the low-poly mesh. The low-poly model is first given UVs so the surface can be represented across a 2D texture. The software then compares the two meshes and records the high-poly surface directions in a normal map, usually using a tangent-space format. The normal map stores direction information for the surface, rather than storing colour or adding extra geometry.
+
+When the normal map is applied to the low-poly model, the renderer uses that direction information when calculating how light interacts with the surface. This makes the lower-resolution mesh appear to have smaller sculpted details that are not physically present in its geometry. It is a useful technique because it can preserve much of the visual detail of a high-poly sculpt while keeping the final model more efficient.
+
+The normal map does not change the actual shape or silhouette of the low-poly mesh. Details that noticeably alter the outline still need to be modelled into the geometry. The wireframe view is therefore useful alongside the normal map because it reveals the actual topology underneath the finished shading and helps show how much of the final appearance comes from the mesh itself and how much comes from the baked surface information.
+
+Learning about projection and normal map baking helped me understand how high-poly sculpting can be combined with a more efficient low-poly asset. If I developed this character further, I would spend more time checking the bake for projection errors, adjusting the projection distance and cage where necessary, and reviewing the UV layout and topology around areas that deform during animation. I would also test the normal map under different lighting conditions to make sure the details remain consistent and do not produce unwanted shading artefacts.`
                     },
                     {
                         title: "Model and Topology",
@@ -1235,7 +1126,6 @@ Overall, I am pleased with how much more developed and visually cohesive the fin
 
         function openGallery(galleryName, card) {
             const gallery = galleries[galleryName];
-
             if (!gallery) return;
 
             activeGallery = galleryName;
@@ -1252,7 +1142,6 @@ Overall, I am pleased with how much more developed and visually cohesive the fin
 
         function showSlide() {
             const gallery = galleries[activeGallery];
-
             if (!gallery) return;
 
             const slide = gallery.slides[activeSlide];
@@ -1337,17 +1226,13 @@ Overall, I am pleased with how much more developed and visually cohesive the fin
                     updateComparison(position);
                 }
 
-                // The visible white line and ↔ handle are the actual control.
-                // Pointer capture keeps dragging smooth even if the pointer leaves the handle.
                 divider.setAttribute("role", "slider");
                 divider.setAttribute("aria-label", "Drag to compare the older and newer versions");
                 divider.setAttribute("aria-valuemin", "0");
                 divider.setAttribute("aria-valuemax", "100");
                 divider.setAttribute("aria-valuenow", "50");
                 divider.tabIndex = 0;
-                // Listen on the whole stage while only starting a drag when the
-                // actual white divider/handle is grabbed. Capturing on the stage
-                // keeps movement continuous even when the pointer moves quickly.
+
                 stage.addEventListener("pointerdown", function (event) {
                     if (!event.target.closest || !event.target.closest(".comparison-divider")) return;
                     event.preventDefault();
@@ -1392,12 +1277,9 @@ Overall, I am pleased with how much more developed and visually cohesive the fin
 
                 image.onerror = function () {
                     modalArt.innerHTML = "";
-
                     const placeholder = document.createElement("div");
                     placeholder.className = "modal-art-placeholder";
-                    placeholder.textContent =
-                        "Image not added yet. Add your file here: " + slide.image;
-
+                    placeholder.textContent = "Image not added yet. Add your file here: " + slide.image;
                     modalArt.appendChild(placeholder);
                 };
 
@@ -1408,22 +1290,15 @@ Overall, I am pleased with how much more developed and visually cohesive the fin
             nextButton.disabled = activeSlide === total - 1;
 
             slideDots.innerHTML = "";
-
             gallery.slides.forEach((item, index) => {
                 const dot = document.createElement("button");
                 dot.type = "button";
-                dot.className = "slide-dot" +
-                    (index === activeSlide ? " active" : "");
-                dot.setAttribute(
-                    "aria-label",
-                    "Go to slide " + (index + 1)
-                );
-
+                dot.className = "slide-dot" + (index === activeSlide ? " active" : "");
+                dot.setAttribute("aria-label", "Go to slide " + (index + 1));
                 dot.addEventListener("click", () => {
                     activeSlide = index;
                     showSlide();
                 });
-
                 slideDots.appendChild(dot);
             });
         }
@@ -1432,36 +1307,26 @@ Overall, I am pleased with how much more developed and visually cohesive the fin
             modal.classList.remove("active");
             modal.setAttribute("aria-hidden", "true");
             document.body.style.overflow = "";
-
             activeGallery = null;
-
-            if (lastFocusedCard) {
-                lastFocusedCard.focus();
-            }
+            if (lastFocusedCard) lastFocusedCard.focus();
         }
 
         function previousSlide() {
             if (!activeGallery || activeSlide <= 0) return;
-
             activeSlide--;
             showSlide();
         }
 
         function nextSlide() {
             if (!activeGallery) return;
-
             const total = galleries[activeGallery].slides.length;
-
             if (activeSlide >= total - 1) return;
-
             activeSlide++;
             showSlide();
         }
 
         document.querySelectorAll("[data-gallery]").forEach(card => {
-            card.addEventListener("click", () => {
-                openGallery(card.dataset.gallery, card);
-            });
+            card.addEventListener("click", () => openGallery(card.dataset.gallery, card));
         });
 
         modalClose.addEventListener("click", closeGallery);
@@ -1469,25 +1334,14 @@ Overall, I am pleased with how much more developed and visually cohesive the fin
         nextButton.addEventListener("click", nextSlide);
 
         modal.addEventListener("click", event => {
-            if (event.target === modal) {
-                closeGallery();
-            }
+            if (event.target === modal) closeGallery();
         });
 
         document.addEventListener("keydown", event => {
             if (!modal.classList.contains("active")) return;
-
-            if (event.key === "Escape") {
-                closeGallery();
-            }
-
-            if (event.key === "ArrowLeft") {
-                previousSlide();
-            }
-
-            if (event.key === "ArrowRight") {
-                nextSlide();
-            }
+            if (event.key === "Escape") closeGallery();
+            if (event.key === "ArrowLeft") previousSlide();
+            if (event.key === "ArrowRight") nextSlide();
         });
     </script>
 
@@ -1527,30 +1381,20 @@ Overall, I am pleased with how much more developed and visually cohesive the fin
             document.body.style.overflow = "hidden";
         }
 
-        // Window capture runs before page/gallery click handlers. Delegation means
-        // images inserted later by galleries, slideshows, or scripts also work.
         window.addEventListener("click", function (event) {
             var target = event.target;
             if (!target || !target.closest) return;
 
             if (target.closest("#globalImageZoom")) {
-                if (target === overlay || target === zoomImage || target === closeButton) {
-                    closeZoom();
-                }
+                if (target === overlay || target === zoomImage || target === closeButton) closeZoom();
                 return;
             }
 
             var image = target.closest("img");
             if (!image) return;
-
-            // Gallery-card previews open their slideshow when clicked. Only
-            // images inside the opened slideshow should use the zoom viewer.
             if (image.closest('.art-card[data-gallery]')) return;
-
-            // Comparison images are part of an interactive overlay, not zoom targets.
             if (image.closest(".comparison-stage")) return;
 
-            // Ignore images that are themselves part of the zoom overlay.
             event.preventDefault();
             event.stopImmediatePropagation();
             openZoom(image);
@@ -1564,9 +1408,7 @@ Overall, I am pleased with how much more developed and visually cohesive the fin
             if (event.target === overlay) closeZoom();
         });
         document.addEventListener("keydown", function (event) {
-            if (event.key === "Escape" && overlay.classList.contains("is-visible")) {
-                closeZoom();
-            }
+            if (event.key === "Escape" && overlay.classList.contains("is-visible")) closeZoom();
         });
     }
 
