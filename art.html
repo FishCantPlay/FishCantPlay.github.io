@@ -20,8 +20,9 @@
     --text-muted:#B6C0BD;
 }
 
-* {box-sizing:border-box;}
-html {scroll-behavior:smooth;}
+* { box-sizing:border-box; }
+
+html { scroll-behavior:smooth; }
 
 body {
     margin:0;
@@ -32,7 +33,7 @@ body {
     overflow-x:hidden;
 }
 
-button {font:inherit;}
+button { font:inherit; }
 
 .background-shape {
     position:fixed;
@@ -43,34 +44,40 @@ button {font:inherit;}
 }
 
 .shape-pink {
-    width:520px;height:520px;
+    width:520px;
+    height:520px;
     background:rgba(232,143,166,.22);
-    top:-180px;left:-180px;
+    top:-180px;
+    left:-180px;
     animation:pinkFloat 18s ease-in-out infinite alternate;
 }
 
 .shape-teal {
-    width:620px;height:620px;
+    width:620px;
+    height:620px;
     background:rgba(3,108,95,.25);
-    right:-250px;bottom:-280px;
+    right:-250px;
+    bottom:-280px;
     animation:tealFloat 22s ease-in-out infinite alternate;
 }
 
 .shape-pink-small {
-    width:280px;height:280px;
+    width:280px;
+    height:280px;
     background:rgba(156,63,87,.16);
-    right:15%;top:20%;
+    right:15%;
+    top:20%;
     animation:pinkFloat 20s ease-in-out infinite alternate;
 }
 
 @keyframes pinkFloat {
-    from {transform:translate(0,0) scale(1);}
-    to {transform:translate(240px,170px) scale(1.15);}
+    from { transform:translate(0,0) scale(1); }
+    to { transform:translate(240px,170px) scale(1.15); }
 }
 
 @keyframes tealFloat {
-    from {transform:translate(0,0) scale(1);}
-    to {transform:translate(-220px,-180px) scale(1.12);}
+    from { transform:translate(0,0) scale(1); }
+    to { transform:translate(-220px,-180px) scale(1.12); }
 }
 
 .page {
@@ -81,7 +88,6 @@ button {font:inherit;}
 }
 
 .page-inner {
-    width:100%;
     max-width:1250px;
     margin:0 auto;
 }
@@ -95,10 +101,12 @@ button {font:inherit;}
 .art-header::before {
     content:"";
     position:absolute;
-    width:560px;height:560px;
+    width:560px;
+    height:560px;
     border:1px solid rgba(232,143,166,.15);
     border-radius:50%;
-    left:50%;top:50%;
+    left:50%;
+    top:50%;
     transform:translate(-50%,-43%);
     pointer-events:none;
     z-index:-1;
@@ -221,6 +229,7 @@ button {font:inherit;}
 }
 
 .card-image {
+    position:relative;
     display:flex;
     align-items:center;
     justify-content:center;
@@ -243,14 +252,18 @@ button {font:inherit;}
     transition:transform .4s ease;
 }
 
-.art-card:hover .card-image img {transform:scale(1.04);}
+.art-card:hover .card-image img {
+    transform:scale(1.04);
+}
 
 .card-image-placeholder {
     padding:20px;
     line-height:1.6;
 }
 
-.card-info {padding:20px 21px 23px;}
+.card-info {
+    padding:20px 21px 23px;
+}
 
 .card-info h3 {
     margin:0 0 9px;
@@ -283,12 +296,12 @@ button {font:inherit;}
     inset:0;
     align-items:center;
     justify-content:center;
-    padding:25px;
-    background:rgba(0,0,0,.88);
+    padding:20px;
+    background:rgba(0,0,0,.90);
     backdrop-filter:blur(8px);
 }
 
-.art-modal.active {display:flex;}
+.art-modal.active { display:flex; }
 
 .modal-content {
     position:relative;
@@ -296,9 +309,9 @@ button {font:inherit;}
     flex-direction:column;
     align-items:center;
     gap:0;
-    width:min(1050px,100%);
+    width:min(1150px,100%);
     max-height:94vh;
-    padding:38px 45px 30px;
+    padding:35px 45px 25px;
     overflow-y:auto;
     overflow-x:hidden;
     background:
@@ -307,22 +320,23 @@ button {font:inherit;}
         #080D0D;
     border:2px solid var(--teal);
     border-radius:3px;
-    box-shadow:12px 12px 0 var(--pink-dark),
-               18px 18px 0 var(--teal-dark),
-               0 0 35px rgba(232,143,166,.16);
-    animation:artModalIn .45s ease;
+    box-shadow:
+        12px 12px 0 var(--pink-dark),
+        18px 18px 0 var(--teal-dark),
+        0 0 35px rgba(232,143,166,.16);
+    animation:artModalIn .4s ease;
 }
 
 @keyframes artModalIn {
-    from {opacity:0;transform:translateY(18px) scale(.985);}
-    to {opacity:1;transform:translateY(0) scale(1);}
+    from { opacity:0; transform:translateY(18px) scale(.985); }
+    to { opacity:1; transform:translateY(0) scale(1); }
 }
 
 .modal-close {
     position:absolute;
     z-index:5;
-    top:10px;
-    right:17px;
+    top:8px;
+    right:15px;
     width:45px;
     height:45px;
     border:none;
@@ -333,18 +347,16 @@ button {font:inherit;}
     cursor:pointer;
 }
 
-.modal-close:hover {color:white;}
+.modal-close:hover { color:white; }
 
 .modal-topline {
     display:flex;
     align-items:center;
-    justify-content:center;
-    flex-wrap:wrap;
-    gap:12px 25px;
+    justify-content:space-between;
+    gap:20px;
     width:100%;
-    padding:0 45px;
-    margin-bottom:20px;
-    text-align:center;
+    padding:0 45px 0 0;
+    margin-bottom:14px;
 }
 
 .modal-number {
@@ -356,15 +368,15 @@ button {font:inherit;}
 
 .modal-gallery-name {
     color:var(--text-muted);
-    font-size:14px;
+    font-size:13px;
     letter-spacing:1px;
-    text-align:center;
+    text-align:right;
 }
 
 .modal-title {
     width:100%;
-    margin:0 auto 12px;
-    padding:0 12px;
+    margin:8px 0 14px;
+    padding:0 15px;
     color:var(--pink);
     text-align:center;
     font-family:"Palatino Linotype",Georgia,serif;
@@ -376,79 +388,89 @@ button {font:inherit;}
     text-shadow:3px 3px 0 var(--pink-dark),6px 6px 0 var(--teal-dark);
 }
 
+/* IMAGE VIEWING AREA */
+
 .modal-art {
     position:relative;
     display:flex;
     align-items:center;
     justify-content:center;
+    flex-shrink:0;
     width:100%;
-    min-height:260px;
-    max-height:48vh;
-    margin:18px auto 28px;
+    height:min(55vh,650px);
+    min-height:240px;
+    margin:12px auto 22px;
+    padding:12px;
     overflow:hidden;
     background:
         radial-gradient(circle at 70% 30%,rgba(232,143,166,.18),transparent 30%),
         radial-gradient(circle at 30% 70%,rgba(3,108,95,.28),transparent 40%),
         #0A1514;
     border:2px solid var(--teal);
-    box-shadow:10px 10px 0 var(--pink-dark),
-               15px 15px 0 var(--teal-dark),
-               0 0 26px rgba(232,143,166,.12);
+    box-shadow:
+        8px 8px 0 var(--pink-dark),
+        12px 12px 0 var(--teal-dark),
+        0 0 26px rgba(232,143,166,.12);
 }
 
 .modal-art img {
     display:block;
     width:100%;
     height:100%;
-    max-height:48vh;
+    max-width:100%;
+    max-height:100%;
     object-fit:contain;
+    object-position:center;
     cursor:zoom-in;
 }
 
 .modal-art-placeholder {
-    padding:45px 25px;
+    padding:30px 25px;
     color:var(--text-muted);
     font-family:Georgia,serif;
-    font-size:20px;
+    font-size:19px;
     line-height:1.6;
     text-align:center;
 }
+
+/* ASSESSMENT TEXT */
 
 .modal-info {
     display:flex;
     flex-direction:column;
     align-items:center;
+    justify-content:center;
     width:100%;
-    max-width:850px;
+    max-width:900px;
     margin:0 auto;
-    padding:0 10px 12px;
+    padding:12px 15px 8px;
     text-align:center;
 }
 
 .modal-info h3 {
     width:100%;
-    margin:0 auto 18px;
-    padding:0 8px;
+    margin:0 0 17px;
     color:var(--teal-light);
     font-family:"Palatino Linotype",Georgia,serif;
-    font-size:19px;
+    font-size:20px;
     font-weight:normal;
-    line-height:1.5;
     letter-spacing:.5px;
+    line-height:1.5;
     text-align:center;
 }
 
 .modal-description {
     width:100%;
-    max-width:800px;
+    max-width:850px;
     margin:0 auto;
     color:var(--text);
     font-size:15px;
     line-height:1.85;
     text-align:center;
     white-space:pre-line;
-    overflow-wrap:break-word;
 }
+
+/* SLIDESHOW CONTROLS */
 
 .modal-controls {
     display:flex;
@@ -457,8 +479,8 @@ button {font:inherit;}
     flex-wrap:wrap;
     gap:22px;
     width:100%;
-    margin-top:30px;
-    padding-top:22px;
+    margin-top:25px;
+    padding-top:20px;
     border-top:1px solid rgba(3,108,95,.5);
 }
 
@@ -476,7 +498,7 @@ button {font:inherit;}
 .slide-button:hover:not(:disabled) {
     background:var(--pink);
     color:var(--black);
-    transform:scale(1.08);
+    transform:scale(1.05);
 }
 
 .slide-button:disabled {
@@ -508,35 +530,29 @@ button {font:inherit;}
 }
 
 .modal-hint {
-    width:100%;
-    margin:17px 0 0;
+    margin:14px 0 0;
     color:var(--text-muted);
-    font-size:13px;
-    line-height:1.5;
+    font-size:12px;
     text-align:center;
 }
 
 /* COMPARISON SLIDES */
 
 .modal-content.comparison-modal {
-    width:min(1800px,98vw);
-    max-height:98vh;
+    width:min(1650px,98vw);
+    max-height:97vh;
     padding:25px clamp(12px,2vw,30px);
-}
-
-.modal-content.comparison-modal .modal-title {
-    margin-bottom:8px;
 }
 
 .modal-content.comparison-modal .modal-art {
     display:block;
     width:100%;
+    height:auto;
     min-height:0;
     max-height:none;
-    height:auto;
-    overflow:visible;
-    margin:12px auto 25px;
+    margin:12px auto 20px;
     padding:0;
+    overflow:visible;
     border:0;
     box-shadow:none;
     background:transparent;
@@ -544,7 +560,7 @@ button {font:inherit;}
 
 .comparison-wrap {
     width:100%;
-    max-width:1700px;
+    max-width:1550px;
     margin:0 auto;
     padding:4px 2px 10px;
     text-align:center;
@@ -553,13 +569,12 @@ button {font:inherit;}
 .comparison-stage {
     position:relative;
     width:100%;
-    height:clamp(450px,65vh,850px);
+    height:min(70vh,850px);
     min-height:400px;
     overflow:hidden;
     background:#0A1514;
     border:2px solid var(--teal);
-    box-shadow:8px 8px 0 var(--pink-dark),
-               12px 12px 0 var(--teal-dark);
+    box-shadow:8px 8px 0 var(--pink-dark),12px 12px 0 var(--teal-dark);
     isolation:isolate;
 }
 
@@ -574,7 +589,7 @@ button {font:inherit;}
     width:100%;
     height:100%;
     max-width:100%;
-    max-height:none!important;
+    max-height:100%;
     object-fit:contain;
     object-position:center;
     background:#0A1514;
@@ -591,6 +606,7 @@ button {font:inherit;}
     font-family:Georgia,serif;
     font-size:clamp(15px,2vw,21px);
     line-height:1.6;
+    text-align:center;
     white-space:pre-line;
     background:radial-gradient(circle at 50% 45%,rgba(3,108,95,.22),transparent 60%),#0A1514;
 }
@@ -635,15 +651,15 @@ button {font:inherit;}
     max-width:45%;
     padding:7px 11px;
     color:white;
-    background:rgba(5,7,7,.78);
+    background:rgba(5,7,7,.85);
     border:1px solid rgba(232,143,166,.7);
     font-size:11px;
     letter-spacing:1px;
     pointer-events:none;
 }
 
-.comparison-label.old {left:12px;}
-.comparison-label.new {right:12px;}
+.comparison-label.old { left:12px; }
+.comparison-label.new { right:12px; }
 
 .comparison-instruction {
     margin:12px 0 0;
@@ -653,38 +669,44 @@ button {font:inherit;}
     text-align:center;
 }
 
-@media(max-width:850px) {
-    .art-grid {grid-template-columns:repeat(2,minmax(0,1fr));}
+/* RESPONSIVE */
 
-    .modal-content {padding:30px 25px;}
+@media(max-width:850px) {
+    .art-grid {
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+
+    .modal-content {
+        padding:30px 25px;
+    }
 
     .modal-art {
-        min-height:240px;
-        max-height:45vh;
+        height:50vh;
+        min-height:220px;
     }
-
-    .modal-art img {max-height:45vh;}
 
     .comparison-stage {
-        height:clamp(400px,65vh,700px);
-        min-height:400px;
-    }
-
-    .comparison-divider::after {
-        width:48px;
-        height:48px;
-        font-size:24px;
+        height:65vh;
+        min-height:350px;
     }
 }
 
 @media(max-width:600px) {
-    .page {padding:35px 18px 75px;}
+    .page {
+        padding:35px 18px 75px;
+    }
 
-    .art-header {padding:35px 10px 50px;}
+    .art-header {
+        padding:35px 10px 50px;
+    }
 
-    .art-header p {font-size:16px;}
+    .art-header p {
+        font-size:16px;
+    }
 
-    .art-grid {grid-template-columns:1fr;}
+    .art-grid {
+        grid-template-columns:1fr;
+    }
 
     .art-navigation {
         flex-direction:column;
@@ -692,54 +714,63 @@ button {font:inherit;}
         margin-bottom:55px;
     }
 
-    .art-navigation a {text-align:center;}
-
-    .section-heading h2 {font-size:28px;}
-
-    .art-modal {padding:10px;}
-
-    .modal-content {
-        gap:0;
-        max-height:96vh;
-        padding:27px 18px 20px;
-        box-shadow:7px 7px 0 var(--pink-dark),
-                   11px 11px 0 var(--teal-dark);
+    .art-navigation a {
+        text-align:center;
     }
 
-    .modal-topline {
-        padding:0 25px;
-        margin-bottom:15px;
+    .section-heading h2 {
+        font-size:28px;
+    }
+
+    .art-modal {
+        padding:8px;
+    }
+
+    .modal-content {
+        max-height:96vh;
+        padding:30px 15px 20px;
+        box-shadow:7px 7px 0 var(--pink-dark),11px 11px 0 var(--teal-dark);
     }
 
     .modal-title {
-        padding:0 8px;
-        margin-bottom:10px;
-        font-size:clamp(30px,8vw,44px);
+        padding:0 12px;
+        margin:8px 0 12px;
+        font-size:clamp(30px,8vw,43px);
+    }
+
+    .modal-topline {
+        padding-right:35px;
+    }
+
+    .modal-gallery-name {
+        font-size:11px;
     }
 
     .modal-art {
+        height:42vh;
         min-height:190px;
-        max-height:38vh;
-        margin:15px auto 23px;
-        box-shadow:6px 6px 0 var(--pink-dark),
-                   9px 9px 0 var(--teal-dark);
+        margin:10px auto 16px;
+        padding:7px;
     }
 
-    .modal-art img {max-height:38vh;}
-
-    .modal-info {padding:0 3px 8px;}
+    .modal-info {
+        padding:10px 5px;
+    }
 
     .modal-info h3 {
         font-size:17px;
-        margin-bottom:14px;
+        margin-bottom:12px;
     }
 
     .modal-description {
-        font-size:14px;
-        line-height:1.8;
+        font-size:13px;
+        line-height:1.75;
     }
 
-    .modal-controls {gap:12px;}
+    .modal-controls {
+        gap:12px;
+        margin-top:20px;
+    }
 
     .slide-button {
         min-width:95px;
@@ -752,18 +783,26 @@ button {font:inherit;}
     }
 
     .comparison-stage {
-        height:clamp(350px,60vh,600px);
-        min-height:350px;
+        height:55vh;
+        min-height:300px;
+    }
+
+    .comparison-divider::after {
+        width:42px;
+        height:42px;
+        font-size:22px;
     }
 
     .comparison-label {
         top:7px;
-        padding:6px;
+        padding:5px 7px;
         font-size:9px;
     }
 
-    .comparison-label.old {left:7px;}
-    .comparison-label.new {right:7px;}
+    .modal-content.comparison-modal {
+        width:98vw;
+        padding:25px 10px;
+    }
 }
 
 @media(prefers-reduced-motion:reduce) {
@@ -774,10 +813,10 @@ button {font:inherit;}
         transition-duration:.01ms!important;
     }
 }
+</style>
 
-/* GLOBAL IMAGE ZOOM */
-
-img {cursor:zoom-in;}
+<style id="global-image-zoom-css">
+img { cursor:zoom-in; }
 
 #globalImageZoom {
     position:fixed;
@@ -792,7 +831,7 @@ img {cursor:zoom-in;}
     cursor:zoom-out;
 }
 
-#globalImageZoom.is-visible {display:flex;}
+#globalImageZoom.is-visible { display:flex; }
 
 #globalImageZoom img {
     display:block;
@@ -846,84 +885,97 @@ img {cursor:zoom-in;}
 </nav>
 
 <section class="art-section" id="3d-art">
-<div class="section-heading"><h2>3D ART</h2><span></span></div>
-<div class="art-grid">
-
-<button class="art-card" type="button" data-gallery="frog">
-    <div class="card-image">
-        <img src="images/art/frog-01-posed.png" alt="Updated frog character model">
+    <div class="section-heading">
+        <h2>3D ART</h2><span></span>
     </div>
-    <div class="card-info">
-        <h3>Frog Character Model</h3>
-        <p>A remake of an earlier character, exploring my development in modelling, sculpting, texturing, rigging and presentation.</p>
-        <span class="card-open">VIEW SLIDESHOW →</span>
-    </div>
-</button>
 
-</div>
+    <div class="art-grid">
+        <button class="art-card" type="button" data-gallery="frog">
+            <div class="card-image">
+                <img src="images/art/frog-01-posed.png" alt="Updated frog character model">
+            </div>
+            <div class="card-info">
+                <h3>Frog Character Model</h3>
+                <p>A remake of an earlier character, exploring my development in modelling, sculpting, texturing, rigging and presentation.</p>
+                <span class="card-open">VIEW SLIDESHOW →</span>
+            </div>
+        </button>
+    </div>
 </section>
 
 <section class="art-section" id="2d-art">
-<div class="section-heading"><h2>2D ART</h2><span></span></div>
-<div class="art-grid">
+    <div class="section-heading">
+        <h2>2D ART</h2><span></span>
+    </div>
 
-<button class="art-card" type="button" data-gallery="deer">
-    <div class="card-image">
-        <img src="images/art/deer-guardian-01-new.png" alt="Redesigned Deer Guardian character illustration">
-    </div>
-    <div class="card-info">
-        <h3>Deer Guardian</h3>
-        <p>A character redesign and refinement project, revisiting an older illustration to improve its visual development, rendering and presentation.</p>
-        <span class="card-open">VIEW SLIDESHOW →</span>
-    </div>
-</button>
+    <div class="art-grid">
 
-<button class="art-card" type="button" data-gallery="creatures">
-    <div class="card-image"><div class="card-image-placeholder">CREATURE ANATOMY STUDIES</div></div>
-    <div class="card-info">
-        <h3>Creature Anatomy Studies</h3>
-        <p>Studies of different animals, focusing on anatomy, proportions and the forms that make each creature recognisable.</p>
-        <span class="card-open">VIEW SLIDESHOW →</span>
-    </div>
-</button>
+        <button class="art-card" type="button" data-gallery="deer">
+            <div class="card-image">
+                <img src="images/art/deer-guardian-01-new.png" alt="Redesigned Deer Guardian character illustration">
+            </div>
+            <div class="card-info">
+                <h3>Deer Guardian</h3>
+                <p>A character redesign and refinement project, revisiting an older illustration to improve its visual development, rendering and presentation.</p>
+                <span class="card-open">VIEW SLIDESHOW →</span>
+            </div>
+        </button>
 
-<button class="art-card" type="button" data-gallery="facial">
-    <div class="card-image">
-        <img src="images/art/facial-study-01-self-portrait.png" alt="Self portrait facial study">
-    </div>
-    <div class="card-info">
-        <h3>Self Portraits and YouTuber Portraits</h3>
-        <p>Facial studies exploring likeness, facial structure, individual features and expression through drawing from reference.</p>
-        <span class="card-open">VIEW SLIDESHOW →</span>
-    </div>
-</button>
+        <button class="art-card" type="button" data-gallery="creatures">
+            <div class="card-image">
+                <div class="card-image-placeholder">CREATURE ANATOMY STUDIES</div>
+            </div>
+            <div class="card-info">
+                <h3>Creature Anatomy Studies</h3>
+                <p>Studies of different animals, focusing on anatomy, proportions and the forms that make each creature recognisable.</p>
+                <span class="card-open">VIEW SLIDESHOW →</span>
+            </div>
+        </button>
 
-</div>
+        <button class="art-card" type="button" data-gallery="facial">
+            <div class="card-image">
+                <img src="images/art/facial-study-01-self-portrait.png" alt="Self portrait facial study">
+            </div>
+            <div class="card-info">
+                <h3>Self Portraits and YouTuber Portraits</h3>
+                <p>Facial studies exploring likeness, facial structure, individual features and expression through drawing from reference.</p>
+                <span class="card-open">VIEW SLIDESHOW →</span>
+            </div>
+        </button>
+
+    </div>
 </section>
 
 <section class="art-section" id="other-art">
-<div class="section-heading"><h2>OTHER</h2><span></span></div>
-<div class="art-grid">
-
-<button class="art-card" type="button" data-gallery="animation">
-    <div class="card-image"><div class="card-image-placeholder">ANIMATION</div></div>
-    <div class="card-info">
-        <h3>Animation</h3>
-        <p>Animation work and experiments exploring movement and visual storytelling.</p>
-        <span class="card-open">VIEW SLIDESHOW →</span>
+    <div class="section-heading">
+        <h2>OTHER</h2><span></span>
     </div>
-</button>
 
-<button class="art-card" type="button" data-gallery="experiments">
-    <div class="card-image"><div class="card-image-placeholder">OTHER EXPERIMENTS</div></div>
-    <div class="card-info">
-        <h3>Other Experiments</h3>
-        <p>Additional creative work and experiments outside my main character art projects.</p>
-        <span class="card-open">VIEW SLIDESHOW →</span>
+    <div class="art-grid">
+
+        <button class="art-card" type="button" data-gallery="animation">
+            <div class="card-image">
+                <div class="card-image-placeholder">ANIMATION</div>
+            </div>
+            <div class="card-info">
+                <h3>Animation</h3>
+                <p>Animation work and experiments exploring movement and visual storytelling.</p>
+                <span class="card-open">VIEW SLIDESHOW →</span>
+            </div>
+        </button>
+
+        <button class="art-card" type="button" data-gallery="experiments">
+            <div class="card-image">
+                <div class="card-image-placeholder">OTHER EXPERIMENTS</div>
+            </div>
+            <div class="card-info">
+                <h3>Other Experiments</h3>
+                <p>Additional creative work and experiments outside my main character art projects.</p>
+                <span class="card-open">VIEW SLIDESHOW →</span>
+            </div>
+        </button>
+
     </div>
-</button>
-
-</div>
 </section>
 
 </div>
@@ -932,31 +984,31 @@ img {cursor:zoom-in;}
 <div class="art-modal" id="artModal" aria-hidden="true">
 <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
 
-<button class="modal-close" id="modalClose" type="button" aria-label="Close slideshow">×</button>
+    <button class="modal-close" id="modalClose" type="button" aria-label="Close slideshow">×</button>
 
-<div class="modal-topline">
-    <span class="modal-number" id="modalNumber">01 / 05</span>
-    <span class="modal-gallery-name" id="modalGalleryName"></span>
-</div>
+    <div class="modal-topline">
+        <span class="modal-number" id="modalNumber">01 / 05</span>
+        <span class="modal-gallery-name" id="modalGalleryName"></span>
+    </div>
 
-<h2 class="modal-title" id="modalTitle">Artwork title</h2>
+    <h2 class="modal-title" id="modalTitle">Artwork title</h2>
 
-<div class="modal-art" id="modalArt">
-    <div class="modal-art-placeholder">Your artwork will appear here.</div>
-</div>
+    <div class="modal-art" id="modalArt">
+        <div class="modal-art-placeholder">Your artwork will appear here.</div>
+    </div>
 
-<div class="modal-info">
-    <h3 id="modalSubtitle">About this slide</h3>
-    <p class="modal-description" id="modalDescription"></p>
-</div>
+    <div class="modal-info">
+        <h3 id="modalSubtitle">About this slide</h3>
+        <p class="modal-description" id="modalDescription"></p>
+    </div>
 
-<div class="modal-controls">
-    <button class="slide-button" id="previousSlide" type="button">← PREVIOUS</button>
-    <div class="slide-dots" id="slideDots"></div>
-    <button class="slide-button" id="nextSlide" type="button">NEXT →</button>
-</div>
+    <div class="modal-controls">
+        <button class="slide-button" id="previousSlide" type="button">← PREVIOUS</button>
+        <div class="slide-dots" id="slideDots"></div>
+        <button class="slide-button" id="nextSlide" type="button">NEXT →</button>
+    </div>
 
-<p class="modal-hint">You can also use the left and right arrow keys to move between slides.</p>
+    <p class="modal-hint">You can also use the left and right arrow keys to move between slides.</p>
 
 </div>
 </div>
@@ -968,11 +1020,11 @@ frog: {
     name:"Frog Character Model",
     slides:[
 
-    {
-        title:"The Finished Frog Model",
-        subtitle:"Revisiting an original character after four years",
-        image:"images/art/frog-01-posed.png",
-        description:`I am really pleased with how this updated version of my frog character has turned out. Revisiting the design after around four years gave me an opportunity to compare my current approach with the original and recognise how much my understanding of character modelling has developed.
+        {
+            title:"The Finished Frog Model",
+            subtitle:"Revisiting an original character after four years",
+            image:"images/art/frog-01-posed.png",
+            description:`I am really pleased with how this updated version of my frog character has turned out. Revisiting the design after around four years gave me an opportunity to compare my current approach with the original and recognise how much my understanding of character modelling has developed.
 
 My main motivation was to bring the character closer to the stylised design I had originally imagined, while improving the quality of the model and exploring techniques that I had not used confidently when I first made it. I wanted to retain the recognisable personality of the original character rather than completely redesign it.
 
@@ -981,13 +1033,13 @@ One of the design changes I made was replacing the backpack with a side satchel.
 The modelling process took considerably less time than it would have when I first created the character. This reflects how much more comfortable I have become with the software and with making decisions throughout production. I was able to approach the forms more confidently and spend more attention on the smaller details and final presentation.
 
 I am not completely satisfied with every part of the result, particularly the topology, which is something I would continue refining. However, I am happy with the progress and feel the updated model is much closer to my original stylised intention. This project has been a useful way of measuring my development, while also showing me how much more deliberately I can approach character modelling now.`
-    },
+        },
 
-    {
-        title:"Rigging and Character Setup",
-        subtitle:"Experimenting with the scarf as an additional limb",
-        image:"images/art/frog-02-rigged.png",
-        description:`Rigging this version gave me the opportunity to explore the character beyond its static appearance. I wanted the model to be something that could be posed and presented effectively, rather than simply being a finished sculpt.
+        {
+            title:"Rigging and Character Setup",
+            subtitle:"Experimenting with the scarf as an additional limb",
+            image:"images/art/frog-02-rigged.png",
+            description:`Rigging this version gave me the opportunity to explore the character beyond its static appearance. I wanted the model to be something that could be posed and presented effectively, rather than simply being a finished sculpt.
 
 One of the most enjoyable parts of this process was making the scarf its own controllable limb within the rig. This was an experiment for me and gave me the chance to explore how an additional character feature could be controlled independently. Rather than treating the scarf as a fixed accessory, I wanted it to contribute to the character's movement and overall silhouette.
 
@@ -998,13 +1050,13 @@ I recreated the poses from the earlier model to make the comparison more meaning
 If I developed the rig further, I would spend more time testing deformations across a wider range of poses and refining any areas where the topology affects the movement. I would also explore more secondary movement for the scarf.
 
 This stage helped me appreciate how modelling decisions influence the later stages of a character pipeline, and why I need to consider the final use of a character while building it.`
-    },
+        },
 
-    {
-        title:"Texturing and Sculpted Details",
-        subtitle:"Developing the materials and surface",
-        image:"images/art/frog-03-substance.png",
-        description:`I used several different programmes throughout this project, with each one contributing to a different part of the workflow. Maya was used for the main modelling process, Substance 3D Painter for texturing, and ZBrush for sculpting smaller details.
+        {
+            title:"Texturing and Sculpted Details",
+            subtitle:"Developing the materials and surface",
+            image:"images/art/frog-03-substance.png",
+            description:`I used several different programmes throughout this project, with each one contributing to a different part of the workflow. Maya was used for the main modelling process, Substance 3D Painter for texturing, and ZBrush for sculpting smaller details.
 
 I wanted the materials and surface details to support the stylised character design rather than make the model unnecessarily realistic. The texturing stage helped bring the different parts of the character together and gave me more control over how the materials were presented.
 
@@ -1015,13 +1067,13 @@ Working between Maya, Substance Painter and ZBrush helped me become more comfort
 One area I would continue developing is my material work. I would like to become more deliberate about how different surfaces respond to light and how their material properties communicate what they are made from. I would also spend more time checking that smaller details remain readable at the final presentation scale.
 
 This project has helped me understand the importance of choosing the right tools for each stage of production and how those decisions affect the quality of the finished character.`
-    },
+        },
 
-    {
-        title:"Final Model, Normal Map and Wireframe",
-        subtitle:"High-to-low poly workflow and normal map projection",
-        image:"images/art/frog-final-normal-wireframe.png",
-        description:`This part of the project demonstrates the technical side of my character workflow, bringing together the finished model, its normal map and the underlying low-poly wireframe.
+        {
+            title:"Final Model, Normal Map and Wireframe",
+            subtitle:"High-to-low poly workflow and normal map projection",
+            image:"images/art/frog-final-normal-wireframe.png",
+            description:`This part of the project demonstrates the technical side of my character workflow, bringing together the finished model, its normal map and the underlying low-poly wireframe.
 
 I used a high-to-low poly workflow, where the detailed high-poly version is used to transfer surface information onto a lower-poly mesh. This allowed me to retain smaller sculpted details without needing all of that detail to exist as actual geometry in the final model.
 
@@ -1036,13 +1088,13 @@ Learning this workflow gave me a better understanding of how high-poly sculpting
 If I were to develop this model further, I would prioritise improving the topology, particularly around areas that need to deform during rigging. I would also spend more time checking the bake for projection errors, adjusting the projection cage and reviewing the UV layout.
 
 I would then test the normal map under different lighting conditions to identify any shading artefacts. These are important considerations because a model needs to remain reliable outside of a single final render.`
-    },
+        },
 
-    {
-        title:"Model and Topology",
-        subtitle:"The structure behind the character",
-        image:"images/art/frog-04-topology.png",
-        description:`This view shows the underlying geometry and topology of my frog model. I wanted to include it because I think it is important to demonstrate more than just the finished appearance of a character. The structure underneath the materials and textures is equally important, particularly when creating a model that is intended to be posed and potentially used in a game or animation.
+        {
+            title:"Model and Topology",
+            subtitle:"The structure behind the character",
+            image:"images/art/frog-04-topology.png",
+            description:`This view shows the underlying geometry and topology of my frog model. I wanted to include it because I think it is important to demonstrate more than just the finished appearance of a character. The structure underneath the materials and textures is equally important, particularly when creating a model that is intended to be posed and potentially used in a game or animation.
 
 Compared with my earlier attempt, I found the modelling process much more straightforward. I am now more comfortable with the tools and have a better understanding of how to approach the construction of a character. This allowed me to make decisions more confidently and focus on the overall forms and design.
 
@@ -1053,13 +1105,13 @@ This is particularly important for a character that has been rigged. Poorly plan
 If I revisited this stage, I would spend more time checking the distribution of geometry, removing unnecessary edge loops where possible and ensuring that the mesh supports the movement required by the rig.
 
 Including this view allows me to evaluate the project more honestly. I can appreciate the progress I have made while also identifying a specific technical skill that I want to improve as I continue developing towards professional 3D character modelling.`
-    },
+        },
 
-    {
-        title:"Character Sheet",
-        subtitle:"Maintaining a consistent design",
-        image:"images/art/frog-05-character-sheet.png",
-        description:`The character sheet brings the design information together and provides a visual reference for the model. It helps establish the character's proportions, accessories and identifying features, giving me a consistent point of reference throughout the modelling process.
+        {
+            title:"Character Sheet",
+            subtitle:"Maintaining a consistent design",
+            image:"images/art/frog-05-character-sheet.png",
+            description:`The character sheet brings the design information together and provides a visual reference for the model. It helps establish the character's proportions, accessories and identifying features, giving me a consistent point of reference throughout the modelling process.
 
 Because this project involved revisiting an older design, having a reference was particularly useful. I wanted the updated model to feel like a development of the original character rather than an unrelated redesign. Keeping the main visual identity consistent helped me make changes without losing the personality of the original concept.
 
@@ -1068,19 +1120,19 @@ The side satchel and scarf are important parts of the character's appearance, an
 This stage reinforced the importance of planning and maintaining visual consistency when creating characters. A character sheet is not just a presentation image; it can also support modelling decisions and help identify whether the finished asset still communicates the intended design.
 
 In future projects, I would like to develop my character sheets further by including more detailed turnaround views, proportion information and material references. This would give me a stronger foundation to work from when moving from an initial concept into a fully developed 3D character.`
-    },
+        },
 
-    {
-        type:"comparison",
-        title:"Four Years of Progress",
-        subtitle:"Comparing the original and updated models",
-        oldLabel:"ORIGINAL FROG MODEL",
-        newLabel:"UPDATED FROG MODEL",
-        oldImage:"images/art/frog-old-model.png",
-        newImage:"images/art/frog-new-model.png",
-        oldPlaceholder:"ORIGINAL FROG MODEL\nOriginal model image unavailable",
-        newPlaceholder:"UPDATED FROG MODEL\nUpdated comparison image unavailable",
-        description:`There are around four years between these versions of my frog character. Revisiting the model gave me a practical way to recognise how my skills, confidence and working process have developed.
+        {
+            type:"comparison",
+            title:"Four Years of Progress",
+            subtitle:"Comparing the original and updated models",
+            oldLabel:"ORIGINAL FROG MODEL",
+            newLabel:"UPDATED FROG MODEL",
+            oldImage:"images/art/frog-old-model.png",
+            newImage:"images/art/frog-new-model.png",
+            oldPlaceholder:"ORIGINAL FROG MODEL\nOriginal model image unavailable",
+            newPlaceholder:"UPDATED FROG MODEL\nUpdated comparison image unavailable",
+            description:`There are around four years between these versions of my frog character. Revisiting the model gave me a practical way to recognise how my skills, confidence and working process have developed.
 
 I feel the updated version is much more stylised and closer to the original concept I created. I was able to complete the modelling more efficiently because I am now more familiar with the software and the decisions involved in creating a character.
 
@@ -1093,20 +1145,18 @@ I am pleased with the result, but I am not treating the project as something tha
 Overall, this remake demonstrates how I can return to existing work, evaluate what is and is not working, and use that evaluation to make purposeful improvements. It has also given me experience with a wider range of software and a better understanding of the relationship between modelling, sculpting, texturing, rigging and rendering.
 
 Drag the divider to compare the two versions directly.`
-    }
-
+        }
     ]
 },
 
 deer: {
     name:"Deer Guardian",
     slides:[
-
-    {
-        title:"The Original Deer Guardian",
-        subtitle:"Evaluating my earlier character illustration",
-        image:"images/art/deer-guardian-02-old.png",
-        description:`My original Deer Guardian character was an exploration of fantasy character design, combining natural elements with a slightly unusual and whimsical appearance. I wanted the character to communicate a strong connection to nature through the antlers, flowers, foliage and botanical patterns within the clothing.
+        {
+            title:"The Original Deer Guardian",
+            subtitle:"Evaluating my earlier character illustration",
+            image:"images/art/deer-guardian-02-old.png",
+            description:`My original Deer Guardian character was an exploration of fantasy character design, combining natural elements with a slightly unusual and whimsical appearance. I wanted the character to communicate a strong connection to nature through the antlers, flowers, foliage and botanical patterns within the clothing.
 
 I think one of the strongest aspects of the original design is its distinctive silhouette and the amount of detail incorporated into the character. The combination of these elements establishes a clear theme and gives the character an identifiable visual identity.
 
@@ -1117,13 +1167,13 @@ Although the character had an interesting design, I wanted to communicate more p
 I decided to revisit this piece because I felt the original concept had potential, but it did not fully demonstrate the level of visual development and rendering I wanted to achieve.
 
 Rather than starting again with an unrelated design, I wanted to see how much I could improve an existing piece through more deliberate artistic decisions. This gave me an opportunity to evaluate my previous work, identify specific weaknesses and use those observations to guide the redesign.`
-    },
+        },
 
-    {
-        title:"The Redesigned Deer Guardian",
-        subtitle:"Improving the character's rendering and visual identity",
-        image:"images/art/deer-guardian-01-new.png",
-        description:`When revisiting my Deer Guardian, I wanted to develop the original design into a more visually engaging and polished character illustration.
+        {
+            title:"The Redesigned Deer Guardian",
+            subtitle:"Improving the character's rendering and visual identity",
+            image:"images/art/deer-guardian-01-new.png",
+            description:`When revisiting my Deer Guardian, I wanted to develop the original design into a more visually engaging and polished character illustration.
 
 One of the biggest improvements was my use of lighting and rendering. I introduced stronger highlights and shadows, particularly across the character's face, skin and clothing, to create more depth and make the character feel more three-dimensional.
 
@@ -1140,17 +1190,17 @@ Despite these improvements, there are still areas I would develop further. I wou
 I would also pay closer attention to the anatomy and positioning of the hands, ensuring they remain clear and believable within the pose. The distinction between materials could be improved further, particularly the fabric of the dress and the decorative botanical elements, by developing their textures, folds and lighting separately.
 
 Overall, I am pleased with how much more developed and visually cohesive the final illustration has become. This refinement has helped me understand the importance of evaluating my own work critically, making purposeful artistic decisions and considering how a character design can be developed further for professional use.`
-    },
+        },
 
-    {
-        type:"comparison",
-        title:"Four Years of Progress",
-        subtitle:"The development of my Deer Guardian",
-        oldLabel:"ORIGINAL DEER GUARDIAN",
-        newLabel:"REDESIGNED DEER GUARDIAN",
-        oldImage:"images/art/deer-guardian-02-old.png",
-        newImage:"images/art/deer-guardian-01-new.png",
-        description:`Comparing these two versions allows me to see how my approach to character illustration has developed over time.
+        {
+            type:"comparison",
+            title:"Four Years of Progress",
+            subtitle:"The development of my Deer Guardian",
+            oldLabel:"ORIGINAL DEER GUARDIAN",
+            newLabel:"REDESIGNED DEER GUARDIAN",
+            oldImage:"images/art/deer-guardian-02-old.png",
+            newImage:"images/art/deer-guardian-01-new.png",
+            description:`Comparing these two versions allows me to see how my approach to character illustration has developed over time.
 
 The original already had a clear fantasy concept and a strong connection to nature, but I felt the rendering and presentation did not communicate the design as effectively as they could.
 
@@ -1161,66 +1211,62 @@ The updated version is much closer to the atmosphere I originally wanted to comm
 There are still areas I would refine, particularly the antlers and hands, but I think the comparison shows a meaningful improvement in my ability to evaluate and develop my own artwork.
 
 Drag the divider to compare the two versions directly.`
-    }
-
+        }
     ]
 },
 
-creatures: {
+creatures:{
     name:"Creature Anatomy Studies",
     slides:[
-
-    {
-        title:"Wolf",
-        subtitle:"Studying animal anatomy and structure",
-        image:"images/art/creature-wolf.png",
-        description:`I included this wolf study as part of my exploration of creature anatomy and animal structure. I wanted to improve my understanding of how an animal's anatomy influences its proportions, silhouette and overall appearance.
+        {
+            title:"Wolf",
+            subtitle:"Studying animal anatomy and structure",
+            image:"images/art/creature-wolf.png",
+            description:`I included this wolf study as part of my exploration of creature anatomy and animal structure. I wanted to improve my understanding of how an animal's anatomy influences its proportions, silhouette and overall appearance.
 
 When developing characters, I think it is important to understand the structures that make up the creatures I am designing rather than relying entirely on what I think an animal should look like. Observational studies give me a stronger foundation to work from and help me make more informed decisions when exaggerating or stylising a design.
 
 For my intended career in 3D character modelling, this is particularly relevant. Understanding anatomy helps me create more convincing forms and gives me a better understanding of how different body parts connect.
 
 I want to continue developing these studies by paying closer attention to the underlying skeletal and muscular structure, rather than only focusing on the external silhouette. This would help me translate the observations into more convincing 3D models.`
-    },
+        },
 
-    {
-        title:"Fox",
-        subtitle:"Observing proportions and identifying features",
-        image:"images/art/creature-fox.png",
-        description:`The fox study gave me another opportunity to observe how an animal's proportions and identifying features contribute to its overall silhouette.
+        {
+            title:"Fox",
+            subtitle:"Observing proportions and identifying features",
+            image:"images/art/creature-fox.png",
+            description:`The fox study gave me another opportunity to observe how an animal's proportions and identifying features contribute to its overall silhouette.
 
 I wanted to pay attention to the relationship between the different parts of the body and how the animal's distinctive features help communicate what it is. Comparing different animals is useful because it encourages me to look beyond general body shapes and identify the details that make each species visually distinct.
 
 This is something I can carry directly into character design. When creating a stylised creature, I want to understand the original anatomy well enough to know which features I can exaggerate and which features are important to retain.
 
 I would like to develop this area further through more detailed anatomical studies, particularly by looking at how the underlying forms influence the visible shape of the animal.`
-    },
+        },
 
-    {
-        title:"Magpie",
-        subtitle:"Studying a different type of creature",
-        image:"images/art/creature-magpie.png",
-        description:`Including a bird study alongside the mammal studies allowed me to explore a different type of animal structure.
+        {
+            title:"Magpie",
+            subtitle:"Studying a different type of creature",
+            image:"images/art/creature-magpie.png",
+            description:`Including a bird study alongside the mammal studies allowed me to explore a different type of animal structure.
 
 Birds have different proportions and anatomical requirements from mammals, so studying them encourages me to think more carefully about how their body structure affects their silhouette and movement.
 
 For character modelling, this is useful because creature design is not limited to human-like bodies. I want to be able to approach a wider range of forms and understand the anatomy that makes each creature believable.
 
 I would like to expand these studies by looking more closely at the relationship between the body, wings and other identifying features. Developing a stronger understanding of these structures would give me more confidence when designing and modelling creatures with less familiar anatomy.`
-    }
-
+        }
     ]
 },
 
-facial: {
+facial:{
     name:"Self Portraits and YouTuber Portraits",
     slides:[
-
-    {
-        title:"Self Portrait",
-        subtitle:"Observing facial proportions and likeness",
-        image:"images/art/facial-study-01-self-portrait.png",
-        description:`This self portrait gave me an opportunity to study facial proportions and observe the features that make a face recognisable.
+        {
+            title:"Self Portrait",
+            subtitle:"Observing facial proportions and likeness",
+            image:"images/art/facial-study-01-self-portrait.png",
+            description:`This self portrait gave me an opportunity to study facial proportions and observe the features that make a face recognisable.
 
 Drawing myself meant that I could focus on translating an existing set of features into an illustration, rather than inventing a face from imagination. I wanted to pay attention to the relationships between the different facial features and how they work together to create an individual likeness.
 
@@ -1229,13 +1275,13 @@ I find facial studies particularly useful because small differences in proportio
 This also links to my interest in 3D character modelling. Understanding facial structure in 2D gives me a useful foundation for thinking about how the same forms need to exist in three dimensions.
 
 If I developed this study further, I would continue practising different angles and expressions, as this would help me become more confident at drawing and understanding a face beyond a single view.`
-    },
+        },
 
-    {
-        title:"YouTuber Portraits",
-        subtitle:"Studying different faces and expressions",
-        image:"images/art/facial-study-02-youtubers.png",
-        description:`These portraits are based on YouTubers whose faces and expressions I wanted to explore through drawing.
+        {
+            title:"YouTuber Portraits",
+            subtitle:"Studying different faces and expressions",
+            image:"images/art/facial-study-02-youtubers.png",
+            description:`These portraits are based on YouTubers whose faces and expressions I wanted to explore through drawing.
 
 I chose to study different people because it gave me the opportunity to work with a range of facial features rather than repeatedly drawing the same type of face. I wanted to become more comfortable observing differences in facial structure and translating those differences into an illustration.
 
@@ -1244,39 +1290,41 @@ One of the things I find interesting about portrait work is how much personality
 This is useful for character design because I want the characters I create to feel individual rather than relying on the same facial structure for every design.
 
 I see these studies as part of building a stronger foundation for both my 2D and 3D work. In particular, I would like to continue practising different expressions, angles and lighting conditions so that I can become more confident at creating believable and recognisable faces.`
-    }
-
+        }
     ]
 },
 
-animation: {
+animation:{
     name:"Animation",
-    slides:[{
-        title:"Animation Work",
-        subtitle:"Additional creative practice",
-        image:"images/art/animation-01.png",
-        description:`This section contains additional animation work from my creative practice. Animation is an area I am interested in exploring alongside character art because it provides another way to communicate a character's personality and movement.
+    slides:[
+        {
+            title:"Animation Work",
+            subtitle:"Additional creative practice",
+            image:"images/art/animation-01.png",
+            description:`This section contains additional animation work from my creative practice. Animation is an area I am interested in exploring alongside character art because it provides another way to communicate a character's personality and movement.
 
 My main professional focus remains 3D character modelling, but understanding how characters move and communicate through animation can also inform how I approach their design and construction.
 
 I want to continue building experience in different creative disciplines while developing my specialist character modelling skills.`
-    }]
+        }
+    ]
 },
 
-experiments: {
+experiments:{
     name:"Other Experiments",
-    slides:[{
-        title:"Other Experiments",
-        subtitle:"Exploring different creative approaches",
-        image:"images/art/other-experiments-01.png",
-        description:`This section brings together additional creative work and experiments that do not fit directly into my main 2D and 3D categories.
+    slides:[
+        {
+            title:"Other Experiments",
+            subtitle:"Exploring different creative approaches",
+            image:"images/art/other-experiments-01.png",
+            description:`This section brings together additional creative work and experiments that do not fit directly into my main 2D and 3D categories.
 
 I enjoy exploring different approaches and trying new techniques because they give me opportunities to develop skills outside my main specialism.
 
 Although my main goal is to become a 3D character modeller, I also want to maintain my interests in 2D art and other creative disciplines. Exploring different types of work helps me build a wider creative skill set and gives me new ideas that I can bring back into my character projects.`
-    }]
+        }
+    ]
 }
-
 };
 
 const modal=document.getElementById("artModal");
@@ -1298,7 +1346,7 @@ let lastFocusedCard=null;
 
 function openGallery(galleryName,card) {
     const gallery=galleries[galleryName];
-    if(!gallery)return;
+    if(!gallery) return;
 
     activeGallery=galleryName;
     activeSlide=0;
@@ -1314,15 +1362,13 @@ function openGallery(galleryName,card) {
 
 function showSlide() {
     const gallery=galleries[activeGallery];
-    if(!gallery)return;
+    if(!gallery) return;
 
     const slide=gallery.slides[activeSlide];
     const total=gallery.slides.length;
 
     modalNumber.textContent=
-        String(activeSlide+1).padStart(2,"0")+
-        " / "+
-        String(total).padStart(2,"0");
+        String(activeSlide+1).padStart(2,"0")+" / "+String(total).padStart(2,"0");
 
     modalGalleryName.textContent=gallery.name;
     modalTitle.textContent=slide.title;
@@ -1397,27 +1443,20 @@ function showSlide() {
         function updateComparison(position) {
             comparisonPosition=Math.max(0,Math.min(100,position));
 
-            oldHalf.style.clipPath=
-                `inset(0 ${100-comparisonPosition}% 0 0)`;
-
-            newHalf.style.clipPath=
-                `inset(0 0 0 ${comparisonPosition}%)`;
+            oldHalf.style.clipPath=`inset(0 ${100-comparisonPosition}% 0 0)`;
+            newHalf.style.clipPath=`inset(0 0 0 ${comparisonPosition}%)`;
 
             divider.style.left=comparisonPosition+"%";
         }
 
         function moveComparisonToPointer(event) {
             const bounds=stage.getBoundingClientRect();
-            if(!bounds.width)return;
+            if(!bounds.width) return;
 
-            const position=
-                ((event.clientX-bounds.left)/bounds.width)*100;
-
+            const position=((event.clientX-bounds.left)/bounds.width)*100;
             updateComparison(position);
-            divider.setAttribute(
-                "aria-valuenow",
-                String(Math.round(comparisonPosition))
-            );
+
+            divider.setAttribute("aria-valuenow",String(Math.round(comparisonPosition)));
         }
 
         divider.setAttribute("role","slider");
@@ -1428,8 +1467,7 @@ function showSlide() {
         divider.tabIndex=0;
 
         stage.addEventListener("pointerdown",function(event) {
-            if(!event.target.closest||
-               !event.target.closest(".comparison-divider"))return;
+            if(!event.target.closest||!event.target.closest(".comparison-divider")) return;
 
             event.preventDefault();
             isDraggingComparison=true;
@@ -1438,7 +1476,7 @@ function showSlide() {
         });
 
         stage.addEventListener("pointermove",function(event) {
-            if(!isDraggingComparison)return;
+            if(!isDraggingComparison) return;
             moveComparisonToPointer(event);
         });
 
@@ -1460,19 +1498,16 @@ function showSlide() {
         divider.addEventListener("keydown",function(event) {
             let next=comparisonPosition;
 
-            if(event.key==="ArrowLeft")next-=2;
-            else if(event.key==="ArrowRight")next+=2;
-            else if(event.key==="Home")next=0;
-            else if(event.key==="End")next=100;
+            if(event.key==="ArrowLeft") next-=2;
+            else if(event.key==="ArrowRight") next+=2;
+            else if(event.key==="Home") next=0;
+            else if(event.key==="End") next=100;
             else return;
 
             event.preventDefault();
             updateComparison(next);
 
-            divider.setAttribute(
-                "aria-valuenow",
-                String(Math.round(comparisonPosition))
-            );
+            divider.setAttribute("aria-valuenow",String(Math.round(comparisonPosition)));
         });
 
         updateComparison(50);
@@ -1507,8 +1542,8 @@ function showSlide() {
 
         dot.type="button";
         dot.className="slide-dot"+(index===activeSlide?" active":"");
-
         dot.setAttribute("aria-label","Go to slide "+(index+1));
+        dot.setAttribute("aria-current",index===activeSlide?"true":"false");
 
         dot.addEventListener("click",()=>{
             activeSlide=index;
@@ -1518,7 +1553,7 @@ function showSlide() {
         slideDots.appendChild(dot);
     });
 
-    /* Start each new slide at the top of the slideshow. */
+    /* Start each slide at the top so the title is always visible. */
     modalContent.scrollTop=0;
 }
 
@@ -1528,20 +1563,20 @@ function closeGallery() {
     document.body.style.overflow="";
     activeGallery=null;
 
-    if(lastFocusedCard)lastFocusedCard.focus();
+    if(lastFocusedCard) lastFocusedCard.focus();
 }
 
 function previousSlide() {
-    if(!activeGallery||activeSlide<=0)return;
+    if(!activeGallery||activeSlide<=0) return;
     activeSlide--;
     showSlide();
 }
 
 function nextSlide() {
-    if(!activeGallery)return;
+    if(!activeGallery) return;
 
     const total=galleries[activeGallery].slides.length;
-    if(activeSlide>=total-1)return;
+    if(activeSlide>=total-1) return;
 
     activeSlide++;
     showSlide();
@@ -1558,22 +1593,24 @@ previousButton.addEventListener("click",previousSlide);
 nextButton.addEventListener("click",nextSlide);
 
 modal.addEventListener("click",event=>{
-    if(event.target===modal)closeGallery();
+    if(event.target===modal) closeGallery();
 });
 
 document.addEventListener("keydown",event=>{
-    if(!modal.classList.contains("active"))return;
+    if(!modal.classList.contains("active")) return;
 
-    if(event.key==="Escape")closeGallery();
-    if(event.key==="ArrowLeft")previousSlide();
-    if(event.key==="ArrowRight")nextSlide();
+    if(event.key==="Escape") closeGallery();
+
+    if(event.key==="ArrowLeft"&&event.target.tagName!=="BUTTON") previousSlide();
+    if(event.key==="ArrowRight"&&event.target.tagName!=="BUTTON") nextSlide();
 });
+</script>
 
-/* GLOBAL IMAGE ZOOM */
-
+<script id="global-image-zoom-js">
 (function() {
+
     function setupGlobalImageZoom() {
-        if(document.getElementById("globalImageZoom"))return;
+        if(document.getElementById("globalImageZoom")) return;
 
         const overlay=document.createElement("div");
         overlay.id="globalImageZoom";
@@ -1600,7 +1637,7 @@ document.addEventListener("keydown",event=>{
 
         function openZoom(image) {
             const src=image.currentSrc||image.getAttribute("src");
-            if(!src)return;
+            if(!src) return;
 
             zoomImage.src=src;
             zoomImage.alt=image.alt||"Enlarged image";
@@ -1610,7 +1647,7 @@ document.addEventListener("keydown",event=>{
 
         window.addEventListener("click",function(event) {
             const target=event.target;
-            if(!target||!target.closest)return;
+            if(!target||!target.closest) return;
 
             if(target.closest("#globalImageZoom")) {
                 if(target===overlay||target===zoomImage||target===closeButton) {
@@ -1620,10 +1657,10 @@ document.addEventListener("keydown",event=>{
             }
 
             const image=target.closest("img");
-            if(!image)return;
+            if(!image) return;
 
-            if(image.closest('.art-card[data-gallery]'))return;
-            if(image.closest(".comparison-stage"))return;
+            if(image.closest('.art-card[data-gallery]')) return;
+            if(image.closest(".comparison-stage")) return;
 
             event.preventDefault();
             event.stopImmediatePropagation();
@@ -1636,7 +1673,7 @@ document.addEventListener("keydown",event=>{
         });
 
         overlay.addEventListener("click",function(event) {
-            if(event.target===overlay)closeZoom();
+            if(event.target===overlay) closeZoom();
         });
 
         document.addEventListener("keydown",function(event) {
@@ -1651,6 +1688,7 @@ document.addEventListener("keydown",event=>{
     } else {
         setupGlobalImageZoom();
     }
+
 })();
 </script>
 
