@@ -156,6 +156,142 @@ footer a {color:var(--blue);}
     .top-nav {padding:16px 5%;gap:12px;}
     .nav-label {font-size:9px;}
 }
+
+
+/* ========================================
+   FAIRYTALE STORYBOOK FINISH
+   ======================================== */
+:root {
+    --brown-dark:#17251b;
+    --brown:#263d2b;
+    --brown-light:#765b38;
+    --paper:#ead9ad;
+    --paper-light:#f5e9c9;
+    --blue:#9bb8bd;
+    --blue-dark:#496d68;
+    --red:#a53c32;
+    --ink:#30251b;
+    --cream:#f3e7c9;
+    --gold:#d6ad5c;
+}
+body {
+    background:
+        radial-gradient(ellipse at 15% 8%,rgba(214,173,92,.13),transparent 32%),
+        radial-gradient(ellipse at 90% 45%,rgba(165,60,50,.13),transparent 35%),
+        repeating-linear-gradient(135deg,rgba(255,255,255,.012) 0 2px,transparent 2px 7px),
+        var(--brown-dark);
+}
+.top-nav {
+    background:#111d16;
+    border-bottom:3px double var(--gold);
+}
+.back-button {color:var(--paper-light);}
+.nav-label {color:var(--gold);}
+.hero {
+    overflow:hidden;
+    background:
+        radial-gradient(ellipse at 50% 115%,rgba(214,173,92,.22),transparent 48%),
+        linear-gradient(180deg,rgba(16,29,20,.38),rgba(16,29,20,.88)),
+        repeating-linear-gradient(90deg,transparent 0 68px,rgba(245,233,201,.035) 69px 70px),
+        #304a32;
+    border-bottom:8px double var(--gold);
+}
+.hero::before,.hero::after {
+    color:var(--gold);
+    text-shadow:0 0 14px rgba(214,173,92,.35);
+}
+.hero::before {content:"❧";font-size:54px;transform:rotate(-22deg);}
+.hero::after {content:"❧";font-size:54px;transform:rotate(22deg);}
+.chapter {color:#e6c77e;}
+.hero h1 {
+    font-family:"Palatino Linotype",Georgia,serif;
+    font-variant:small-caps;
+    letter-spacing:3px;
+    color:#f4e6bd;
+    text-shadow:3px 4px 0 #7e3029,6px 7px 0 rgba(20,25,17,.7);
+}
+.flourish {color:var(--gold);}
+.hero-subtitle {color:#f4e6bd;}
+.hero-description {color:#dfd1ad;}
+.button {
+    border:2px double var(--gold);
+    color:#f4e6bd;
+    background:rgba(20,35,23,.45);
+    box-shadow:3px 3px 0 rgba(0,0,0,.25);
+    transition:transform .2s,background .2s,color .2s;
+}
+.button:hover {
+    background:var(--gold);
+    color:#263323;
+    transform:translateY(-2px) rotate(-1deg);
+}
+.chapter-heading span {color:var(--gold);}
+.chapter-heading h2 {
+    color:#f0dfb5;
+    font-variant:small-caps;
+    letter-spacing:1px;
+    text-shadow:2px 2px 0 #6e3029;
+}
+.ornament {color:var(--gold);}
+.paper {
+    background:
+        radial-gradient(circle at 12% 18%,rgba(255,255,255,.32),transparent 34%),
+        radial-gradient(circle at 88% 82%,rgba(139,94,49,.10),transparent 38%),
+        repeating-linear-gradient(0deg,rgba(91,63,34,.025) 0 1px,transparent 1px 5px),
+        var(--paper);
+    border:1px solid #b9975c;
+    box-shadow:0 0 0 5px #304a32,0 0 0 8px var(--gold),10px 12px 0 rgba(0,0,0,.24);
+}
+.paper h3 {font-variant:small-caps;font-size:27px;}
+.paper p:first-of-type::first-letter {
+    float:left;
+    font-size:3.3em;
+    line-height:.82;
+    padding:5px 8px 0 0;
+    color:var(--red);
+    font-family:Georgia,serif;
+}
+.card,.gallery-card,.media-card {
+    background:linear-gradient(145deg,#354b34,#233627);
+    border:2px solid #b99555;
+    box-shadow:5px 6px 0 rgba(0,0,0,.22);
+}
+.card:hover,.gallery-card:hover {border-color:#e4c47a;}
+.card h3,.gallery-card h3,.media-card h3 {color:#f1dfb4;font-variant:small-caps;}
+.card p,.gallery-card p,.media-card p {color:#e0d3b5;}
+.card-image {
+    background:#17251b;
+    border:2px solid #b99555;
+    padding:7px;
+}
+.gallery-preview {
+    background:#17251b;
+    border:2px solid #b99555;
+    box-shadow:inset 0 0 22px rgba(0,0,0,.35);
+}
+.gallery-preview img {max-width:100%;max-height:220px;object-fit:contain;}
+.process-card {
+    background:rgba(234,217,173,.08);
+    border-top:3px solid var(--gold);
+    border-bottom:1px solid rgba(214,173,92,.35);
+}
+.process-card h3 {color:#f1dfb4;}
+.process-card p {color:#e0d3b5;}
+.tag {border-color:var(--gold);color:#e6c77e;}
+.reflection {
+    background:rgba(165,60,50,.12);
+    border:1px solid var(--gold);
+    box-shadow:5px 6px 0 rgba(0,0,0,.2);
+}
+.media-card video,.media-card audio {accent-color:var(--gold);}
+.media-note {color:#e6c77e!important;}
+footer {border-top:5px double var(--gold);background:#111d16;}
+footer a {color:#e6c77e;}
+@media(max-width:750px) {
+    .hero::before {left:5%;}
+    .hero::after {right:5%;}
+}
+
 </style>
 
 <style id="global-image-zoom-css">
@@ -293,8 +429,8 @@ img { cursor: zoom-in; }
     <div class="media-grid">
         <article class="media-card"><h3>Voice Acting — Cinderella</h3><p>I performed Cinderella's dialogue using a Blue Yeti microphone and edited the recordings in BandLab. I used noise gates to reduce background fan and room noise, then cut, labelled and exported the clips so they could be identified for implementation. The performance needed to move from fragile and uncertain towards increasingly demanding as Cinderella's requests became more disturbing.</p><audio controls preload="none"><source src="audio/cinderella-dialogue.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio><p class="media-note">Cinderella dialogue: <code>audio/cinderella-dialogue.mp3</code></p></article>
         <article class="media-card"><h3>Voice Acting — The Narrator</h3><p>I wrote and performed the Narrator's monologue for the final sequence. The delivery was intended to sound calm and coaxing while gradually revealing a manipulative quality. I designed the speech to be interrupted by the player's interaction with the chair, making the rejection of escapism an action rather than only a spoken theme. A separate exported Narrator audio file is not included in the supplied media list, so I have not added a non-working player here.</p><p class="media-note">Narrator performance is documented in the case study; no separate audio clip is linked.</p></article>
-        <article class="media-card"><h3>Main Menu Music</h3><p>I composed the menu track in BandLab using layered vocal humming because I did not have the cable needed to connect my keyboard directly to the computer. I built a low repeating foundation, added higher harmonies and kept the violin-like quality that emerged. Fireplace crackle, page turns and a book being placed down helped connect the abstract vocal layers to the game's setting.</p><audio controls preload="none"><source src="audio/main-menu-theme.wav" type="audio/mpeg">Your browser does not support audio playback.</audio><p class="media-note">Main menu theme: <code>audio/main-menu-theme.wav</code></p></article>
-        <article class="media-card"><h3>Experimental Ending Track — Unfinished</h3><p>This was an experimental piece for the ending where the player remains in the chair. I layered soft vocal tones with a high frequency that gradually intensified to suggest dissociation and the loss of awareness. I did not finish the track and it was cut from the game, so it is presented as work in progress rather than a completed composition.</p><audio controls preload="none"><source src="audio/ending-experiment.wav" type="audio/mpeg">Your browser does not support audio playback.</audio><p class="media-note">Unfinished experiment, not used in the game: <code>audio/ending-experiment.wav</code></p></article>
+        <article class="media-card"><h3>Main Menu Music</h3><p>I composed the menu track in BandLab using layered vocal humming because I did not have the cable needed to connect my keyboard directly to the computer. I built a low repeating foundation, added higher harmonies and kept the violin-like quality that emerged. Fireplace crackle, page turns and a book being placed down helped connect the abstract vocal layers to the game's setting.</p><audio controls preload="none"><source src="audio/main-menu-theme.wav" type="audio/wav">Your browser does not support audio playback.</audio><p class="media-note">Main menu theme: <code>audio/main-menu-theme.wav</code></p></article>
+        <article class="media-card"><h3>Experimental Ending Track — Unfinished</h3><p>This was an experimental piece for the ending where the player remains in the chair. I layered soft vocal tones with a high frequency that gradually intensified to suggest dissociation and the loss of awareness. I did not finish the track and it was cut from the game, so it is presented as work in progress rather than a completed composition.</p><audio controls preload="none"><source src="audio/ending-experiment.wav" type="audio/wav">Your browser does not support audio playback.</audio><p class="media-note">Unfinished experiment, not used in the game: <code>audio/ending-experiment.wav</code></p></article>
     </div>
 </section>
 
