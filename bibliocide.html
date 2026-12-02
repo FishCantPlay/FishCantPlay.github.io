@@ -85,14 +85,7 @@ main {max-width:1100px;padding:50px 6%;margin:auto;}
 .paper h3 {color:var(--red);font-weight:normal;font-size:24px;}
 .paper p {font-size:15px;}
 .two-column {display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;}
-.image-placeholder {
-    min-height:230px;padding:25px;display:flex;flex-direction:column;
-    align-items:center;justify-content:center;text-align:center;
-    background:linear-gradient(135deg,rgba(139,48,41,.2),transparent),#32231d;
-    border:3px double var(--paper);color:var(--paper);font-size:12px;line-height:1.7;
-}
-.image-placeholder strong {display:block;font-size:16px;margin-bottom:12px;color:var(--blue);}
-.image-placeholder img {width:100%;height:100%;object-fit:contain;}
+.card-image {display:block;width:100%;height:210px;object-fit:contain;background:#241914;margin-bottom:18px;border:1px solid rgba(216,195,154,.35);}
 .grid {display:grid;grid-template-columns:repeat(2,1fr);gap:25px;}
 .card {background:#30221b;border:1px solid var(--paper);padding:20px;transition:.3s;}
 .card:hover {transform:translateY(-3px);border-color:var(--blue);}
@@ -233,7 +226,7 @@ img { cursor: zoom-in; }
             <p>With the rat as a companion, the player works through the fairytale rooms, solving puzzles and collecting books. The journey ends at the furnace, where the player has to choose between returning to the comfort of fantasy or rejecting it and facing reality.</p>
             <p>The game is not really about saving a world. It is about recognising when something that once felt comforting has become a way of avoiding reality, and how difficult it can be to let that go.</p>
         </div>
-        <div class="media-card"><h3>Bibliocide — Gameplay</h3><p>This recorded gameplay shows the project as an implemented experience, rather than only the concept I helped plan. It provides context for the character art, voice work and music discussed throughout this case study.</p><video controls preload="metadata" style="width:100%;max-height:420px;background:#160f0c;"><source src="video/bibliocide-gameplay.mp4" type="video/mp4">Your browser does not support video playback.</video><p class="media-note">Gameplay recording: <code>video/bibliocide-gameplay.mp4</code></p></div>
+        <div class="media-card"><h3>Bibliocide — Gameplay</h3><p>This recorded gameplay shows the project as an implemented experience, rather than only the concept I helped plan. It provides context for the character art, voice work and music discussed throughout this case study.</p><video controls preload="metadata" style="width:100%;max-height:420px;background:#160f0c;"><source src="audio/bibliocide-gameplay.mp4" type="video/mp4">Your browser does not support video playback.</video><p class="media-note">Gameplay recording: <code>audio/bibliocide-gameplay.mp4</code></p></div>
     </div>
 </section>
 
@@ -242,22 +235,22 @@ img { cursor: zoom-in; }
     <p class="section-intro">The game moves through a series of fairytale rooms. The plan changed during development, so this is the final intended flow rather than every idea making it into the build.</p>
     <div class="grid">
         <article class="card">
-            <div class="image-placeholder"><strong>CINDERELLA'S ROOM</strong>Room concept and spatial planning are shown in the environment concepts slideshow below.</div>
+            <img class="card-image" src="images/bibliocide/environment-cinderella-room-plan.png" alt="Cinderella's Room environment plan and perspective concept">
             <h3>Cinderella's Room</h3>
             <p>The player gathers five items for Cinderella and places them on the central table. Once the set is complete, an unexpected sixth slot appears and Cinderella demands one of her sister's eyes. The rat was also intended to retrieve an item from a cupboard that the player could not reach.</p>
         </article>
         <article class="card">
-            <div class="image-placeholder"><strong>JACK'S ROOM</strong>Room concept and spatial planning are shown in the environment concepts slideshow below.</div>
+            <img class="card-image" src="images/bibliocide/environment-jack-room-plan.png" alt="Jack's Room environment plan and perspective concept">
             <h3>Jack's Room</h3>
             <p>The Bean Seller trades fertiliser for coins, which the rat helps retrieve through mouseholes. The player uses the fertiliser to grow the beanstalk in stages, then buys a special bean to scare the goose away from the book it guards. The original idea was more mechanically layered, but was simplified during development.</p>
         </article>
         <article class="card">
-            <div class="image-placeholder"><strong>PLANNED ALICE ROOM — CUT</strong>The White Rabbit concepts below document this planned section. The room itself was not built.</div>
+            <img class="card-image" src="images/bibliocide/concept-white-rabbit.png" alt="White Rabbit concepts for the planned Alice room, which was cut">
             <h3>The Alice Room — Cut</h3>
             <p>This planned room was based on Alice in Wonderland. The player would shrink after eating a cake, avoid a hostile White Rabbit and use the rat's squeaks as an audio cue while navigating a stealth section. It was cut because of time and technical limitations, so it did not make it into the final game.</p>
         </article>
         <article class="card">
-            <div class="image-placeholder"><strong>THE FURNACE ROOM</strong>The early layout and room plan are included in the environment concepts slideshow.</div>
+            <img class="card-image" src="images/bibliocide/environment-furnace-room-plan.png" alt="Furnace Room environment plan and perspective concept">
             <h3>The Furnace Room</h3>
             <p>The final room presents the player with the books they have collected. The Narrator tries to persuade them to sit down, read and return to the stories. The player can remain in the chair and surrender to escapism, or burn the books and leave the fairytale world behind. If they burn the books, the rat jumps into the fire and the player returns to reality alone.</p>
         </article>
@@ -286,7 +279,7 @@ img { cursor: zoom-in; }
         <article class="gallery-card"><div class="gallery-preview"><img src="images/bibliocide/concept-cinderella-stepsisters.png" alt="Cinderella and Stepsisters shared character concept"></div><h3>Cinderella & Stepsisters — Shared Concept</h3><p>One shared concept sheet showing the related cardboard-cut-out character direction, followed by the refined final illustrations. I used theatrical references and simplified forms to make the characters feel like deliberately artificial storybook figures.</p><button class="button" onclick="openGallery('cinderellaStepsisters')">VIEW SLIDES</button></article>
         <article class="gallery-card"><div class="gallery-preview"><img src="images/bibliocide/concept-white-rabbit.png" alt="White Rabbit alternative concepts"></div><h3>White Rabbit — Alternative Designs</h3><p>The anthropomorphic and more realistic interpretations are presented together because they were alternatives for the same character in the planned Alice room. The comparison was intended to help establish the tone before the room was cut.</p><button class="button" onclick="openGallery('whiteRabbit')">VIEW SLIDES</button></article>
         <article class="gallery-card"><div class="gallery-preview"><img src="images/bibliocide/concept-embden-goose.png" alt="Embden Goose character concept"></div><h3>Embden Goose Concept</h3><p>A single character concept developed as a practical reference for the 3D modelling stage, with attention to the beak profile, skull volume and neck structure.</p><button class="button" onclick="openGallery('goose')">VIEW SLIDES</button></article>
-        <article class="gallery-card"><div class="gallery-preview"><img src="images/bibliocide/enviroment-cinderella-room-plan.png" alt="Cinderella room plan and perspective concept"></div><h3>Environment & Room Planning</h3><p>Each room's plan and perspective material is kept together as one concept. The rough sketches show how I first communicated spatial ideas; the room plans show the more developed layout and prop planning.</p><button class="button" onclick="openGallery('environmentConcepts')">VIEW SLIDES</button></article>
+        <article class="gallery-card"><div class="gallery-preview"><img src="images/bibliocide/environment-cinderella-room-plan.png" alt="Cinderella room plan and perspective concept"></div><h3>Environment & Room Planning</h3><p>Each room's plan and perspective material is kept together as one concept. The rough sketches show how I first communicated spatial ideas; the room plans show the more developed layout and prop planning.</p><button class="button" onclick="openGallery('environmentConcepts')">VIEW SLIDES</button></article>
         <article class="gallery-card"><div class="gallery-preview"><img src="images/bibliocide/rat-idle.png" alt="Rat idle sprite artwork"></div><h3>Rat Character & Animation</h3><p>The rat was the game's visual companion. These slides show the idle artwork and the scratch and run animation assets, including my decisions around limited frames and deliberately uneven movement.</p><button class="button" onclick="openGallery('ratAnimation')">VIEW SLIDES</button></article>
         <article class="gallery-card"><div class="gallery-preview"><img src="images/bibliocide/bean-seller-final.png" alt="Bean Seller final sprite"></div><h3>Bean Seller & Environmental Style</h3><p>The Bean Seller was reduced from a planned animated character to two simplified poses. The wooden crate mockup communicated a proposed illustrated, cell-shaded treatment for environmental props.</p><button class="button" onclick="openGallery('supportingArtwork')">VIEW SLIDES</button></article>
         <article class="gallery-card"><div class="gallery-preview"><img src="images/bibliocide/rough-opening-hallway.png" alt="Rough opening hallway spatial sketch"></div><h3>Early Spatial Sketches</h3><p>Rough hallway, puzzle-room and furnace-room drawings helped translate verbal ideas into visible layouts the group could discuss and understand.</p><button class="button" onclick="openGallery('roughLayouts')">VIEW SLIDES</button></article>
@@ -298,10 +291,10 @@ img { cursor: zoom-in; }
     <div class="chapter-heading"><span>CHAPTER V</span><h2>Voice Acting & Music</h2><div class="ornament">❧ ✦ ❧</div></div>
     <p class="section-intro">I recorded and edited the character dialogue and composed the main-menu music in BandLab. The supplied clips below are the files available for this portfolio page. The experimental ending track is unfinished and was not included as a completed game asset.</p>
     <div class="media-grid">
-        <article class="media-card"><h3>Voice Acting — Cinderella</h3><p>I performed Cinderella's dialogue using a Blue Yeti microphone and edited the recordings in BandLab. I used noise gates to reduce background fan and room noise, then cut, labelled and exported the clips so they could be identified for implementation. The performance needed to move from fragile and uncertain towards increasingly demanding as Cinderella's requests became more disturbing.</p><audio controls preload="none"><source src="audio/cinderella-dialog.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio><p class="media-note">Cinderella dialogue: <code>audio/cinderella-dialog.mp3</code></p></article>
+        <article class="media-card"><h3>Voice Acting — Cinderella</h3><p>I performed Cinderella's dialogue using a Blue Yeti microphone and edited the recordings in BandLab. I used noise gates to reduce background fan and room noise, then cut, labelled and exported the clips so they could be identified for implementation. The performance needed to move from fragile and uncertain towards increasingly demanding as Cinderella's requests became more disturbing.</p><audio controls preload="none"><source src="audio/cinderella-dialogue.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio><p class="media-note">Cinderella dialogue: <code>audio/cinderella-dialogue.mp3</code></p></article>
         <article class="media-card"><h3>Voice Acting — The Narrator</h3><p>I wrote and performed the Narrator's monologue for the final sequence. The delivery was intended to sound calm and coaxing while gradually revealing a manipulative quality. I designed the speech to be interrupted by the player's interaction with the chair, making the rejection of escapism an action rather than only a spoken theme. A separate exported Narrator audio file is not included in the supplied media list, so I have not added a non-working player here.</p><p class="media-note">Narrator performance is documented in the case study; no separate audio clip is linked.</p></article>
-        <article class="media-card"><h3>Main Menu Music</h3><p>I composed the menu track in BandLab using layered vocal humming because I did not have the cable needed to connect my keyboard directly to the computer. I built a low repeating foundation, added higher harmonies and kept the violin-like quality that emerged. Fireplace crackle, page turns and a book being placed down helped connect the abstract vocal layers to the game's setting.</p><audio controls preload="none"><source src="audio/main-menu-theme.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio><p class="media-note">Main menu theme: <code>audio/main-menu-theme.mp3</code></p></article>
-        <article class="media-card"><h3>Experimental Ending Track — Unfinished</h3><p>This was an experimental piece for the ending where the player remains in the chair. I layered soft vocal tones with a high frequency that gradually intensified to suggest dissociation and the loss of awareness. I did not finish the track and it was cut from the game, so it is presented as work in progress rather than a completed composition.</p><audio controls preload="none"><source src="audio/ending-experiement.mp3" type="audio/mpeg">Your browser does not support audio playback.</audio><p class="media-note">Unfinished experiment, not used in the game: <code>audio/ending-experiement.mp3</code></p></article>
+        <article class="media-card"><h3>Main Menu Music</h3><p>I composed the menu track in BandLab using layered vocal humming because I did not have the cable needed to connect my keyboard directly to the computer. I built a low repeating foundation, added higher harmonies and kept the violin-like quality that emerged. Fireplace crackle, page turns and a book being placed down helped connect the abstract vocal layers to the game's setting.</p><audio controls preload="none"><source src="audio/main-menu-theme.wav" type="audio/mpeg">Your browser does not support audio playback.</audio><p class="media-note">Main menu theme: <code>audio/main-menu-theme.wav</code></p></article>
+        <article class="media-card"><h3>Experimental Ending Track — Unfinished</h3><p>This was an experimental piece for the ending where the player remains in the chair. I layered soft vocal tones with a high frequency that gradually intensified to suggest dissociation and the loss of awareness. I did not finish the track and it was cut from the game, so it is presented as work in progress rather than a completed composition.</p><audio controls preload="none"><source src="audio/ending-experiment.wav" type="audio/mpeg">Your browser does not support audio playback.</audio><p class="media-note">Unfinished experiment, not used in the game: <code>audio/ending-experiment.wav</code></p></article>
     </div>
 </section>
 
@@ -329,14 +322,11 @@ img { cursor: zoom-in; }
 
 <section class="section" id="playtesting">
     <div class="chapter-heading"><span>CHAPTER VIII</span><h2>Playtesting & Evaluation</h2><div class="ornament">✦ ❧ ✦</div></div>
-    <div class="two-column">
-        <div class="paper">
+    <div class="paper">
             <h3>From greybox to a fuller game</h3>
             <p>The first greybox test showed that the core layout and concept were understandable, and players responded well to the idea, level design and dialogue. Some people found the subtitles too fast to read, which reinforced why I wanted the voice acting included. The test also exposed that many of our completed assets had not yet been integrated.</p>
             <p>By the second playtest, the game felt much more complete. The artwork, rat animations, voice acting and main menu music were present. Players responded positively to the atmosphere, the spoken dialogue and the rat's personality. Some technical issues remained, including the rat moving backwards during its run animation and bugs that could interrupt progression.</p>
             <p>I was pleased that players enjoyed the game and that the art and audio were noticed. At the same time, I could see how much stronger the final experience could have been with better communication and a more reliable implementation process.</p>
-        </div>
-        <div class="image-placeholder"><strong>PLAYTEST COMPARISON</strong>Use this space for a greybox screenshot beside a screenshot from the second playtest, or open the playtest slideshow above.</div>
     </div>
 </section>
 
@@ -357,7 +347,7 @@ img { cursor: zoom-in; }
             <span class="modal-title" id="modalTitle">ARTWORK</span>
             <button class="close-modal" onclick="closeGallery()" aria-label="Close slideshow">×</button>
         </div>
-        <div class="modal-image-wrap" id="modalImage">Add an image file to this slide.</div>
+        <div class="modal-image-wrap" id="modalImage"></div>
         <p class="modal-caption" id="modalCaption"></p>
         <div class="modal-controls">
             <button class="button" onclick="changeSlide(-1)">PREVIOUS</button>
@@ -388,10 +378,10 @@ const galleries = {
         {src:"images/bibliocide/concept-embden-goose.png",caption:"Embden Goose concept. I chose this breed for its recognisable heavy beak and fairytale association, then focused the drawing on beak curvature, skull volume and neck structure. The purpose was to give the modeller a clear species reference while retaining simplified proportions that suited the illustrated style. I cannot confirm from my own evidence whether the concept was ultimately translated into a model."}
     ]},
     environmentConcepts:{title:"ENVIRONMENT & ROOM CONCEPTS",slides:[
-        {src:"images/bibliocide/enviroment-cinderella-room-plan.png",caption:"Cinderella's Room — plan and perspective material are treated as one room concept. I used annotations and prop planning to clarify the item-placement puzzle and communicate how the room should function, not simply how it should look."},
-        {src:"images/bibliocide/enviroment-jack-room-plan.png",caption:"Jack's Room — one combined room concept covering the spatial layout and the mousehole, Bean Seller and beanstalk progression. I adjusted the layout to make the puzzle route and vertical progression easier to understand."},
-        {src:"images/bibliocide/enviroment-opening-hallway-plan.png",caption:"Opening Hallway — room concept showing the entry route and transition into the fairytale environment. The hallway needed to establish the game's atmosphere while orienting the player."},
-        {src:"images/bibliocide/envrioment-furnace-room-plan.png",caption:"Furnace Room — one room concept centred on the furnace and reading chair. The composition supports the final choice and keeps the emotional focus on the books, the narrator and the player's decision."}
+        {src:"images/bibliocide/environment-cinderella-room-plan.png",caption:"Cinderella's Room — plan and perspective material are treated as one room concept. I used annotations and prop planning to clarify the item-placement puzzle and communicate how the room should function, not simply how it should look."},
+        {src:"images/bibliocide/environment-jack-room-plan.png",caption:"Jack's Room — one combined room concept covering the spatial layout and the mousehole, Bean Seller and beanstalk progression. I adjusted the layout to make the puzzle route and vertical progression easier to understand."},
+        {src:"images/bibliocide/environment-opening-hallway-plan.png",caption:"Opening Hallway — room concept showing the entry route and transition into the fairytale environment. The hallway needed to establish the game's atmosphere while orienting the player."},
+        {src:"images/bibliocide/environment-furnace-room-plan.png",caption:"Furnace Room — one room concept centred on the furnace and reading chair. The composition supports the final choice and keeps the emotional focus on the books, the narrator and the player's decision."}
     ]},
     ratAnimation:{title:"RAT CHARACTER & ANIMATION",slides:[
         {src:"images/bibliocide/rat-idle.png",caption:"Rat idle sprite. I used a photograph of myself holding a similarly sized plush as a scale and hand-position reference. The flat grey hand deliberately references the anonymous reader-insert trope, allowing the player to imagine themselves in the scene. I used hard-edged shapes and lasso selections to give the rat a rough, tactile silhouette."},
@@ -437,14 +427,12 @@ function renderSlide() {
     document.getElementById("modalTitle").textContent = activeGallery.title;
     const imageBox = document.getElementById("modalImage");
     imageBox.innerHTML = "";
-    if (slide.src && slide.src !== "ADD IMAGE PATH HERE") {
+    if (slide.src) {
         const img = document.createElement("img");
         img.src = slide.src;
         img.alt = slide.caption;
         img.onerror = () => { imageBox.textContent = "Image not found — check the file path: " + slide.src; };
         imageBox.appendChild(img);
-    } else {
-        imageBox.textContent = "Image not supplied for this slide.";
     }
     document.getElementById("modalCaption").textContent = slide.caption;
     document.getElementById("modalCount").textContent = (activeSlide + 1) + " / " + activeGallery.slides.length;
