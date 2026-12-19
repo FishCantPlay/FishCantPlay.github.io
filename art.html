@@ -964,6 +964,17 @@ img { cursor:zoom-in; }
             </div>
         </button>
 
+        <button class="art-card" type="button" data-gallery="dhmisDub">
+            <div class="card-image">
+                <div class="card-image-placeholder">DUB NIGHT LIVE</div>
+            </div>
+            <div class="card-info">
+                <h3>Creativity Song Dub</h3>
+                <p>A performance of the Creativity Song from <em>Don't Hug Me I'm Scared</em>, recorded at Dub Night Live.</p>
+                <span class="card-open">WATCH VIDEO →</span>
+            </div>
+        </button>
+
         <button class="art-card" type="button" data-gallery="experiments">
             <div class="card-image">
                 <img src="images/art/watermark-final.png" alt="Final FishCantDraw watermark design">
@@ -1296,6 +1307,21 @@ For this portfolio submission, my completed character modelling, creature anatom
     ]
 },
 
+dhmisDub:{
+    name:"Dub Night Live",
+    slides:[
+        {
+            type:"video",
+            title:"The Creativity Song",
+            subtitle:"A dub performance recorded at Dub Night Live",
+            video:"dhmisme.mp4",
+            description:`My performance of the Creativity Song from Don't Hug Me I'm Scared, recorded at Dub Night Live.
+
+Original series and characters: Don't Hug Me I'm Scared, created by Becky Sloan, Joseph Pelling and Baker Terry. Original production company: Blink Industries. This is a fan performance; all rights to the original series, characters and song remain with their respective creators and rights holders.`
+        }
+    ]
+},
+
 experiments:{
     name:"Watermarks & Signatures",
     slides:[
@@ -1384,7 +1410,26 @@ function showSlide() {
     modalArt.innerHTML="";
     modalContent.classList.toggle("comparison-modal",slide.type==="comparison");
 
-    if(slide.type==="comparison") {
+    if(slide.type==="video") {
+
+        const video=document.createElement("video");
+        video.controls=true;
+        video.playsInline=true;
+        video.preload="metadata";
+        video.setAttribute("aria-label",slide.title);
+
+        const source=document.createElement("source");
+        source.src=slide.video;
+        source.type="video/mp4";
+        video.appendChild(source);
+
+        const fallback=document.createElement("p");
+        fallback.textContent="Your browser does not support embedded video.";
+        video.appendChild(fallback);
+
+        modalArt.appendChild(video);
+
+    } else if(slide.type==="comparison") {
 
         const wrap=document.createElement("div");
         wrap.className="comparison-wrap";
